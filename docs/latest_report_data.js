@@ -1,32 +1,32 @@
 window.LATEST_FINANCE_REPORT = {
   "meta": {
     "bulten_adi": "Günlük Küresel ve Yerel Finans Bülteni",
-    "tarih": "2026-12-24",
-    "olusturulma_zamani": "2026-12-24 13:48:36",
-    "tahmini_okuma_suresi_saniye": 452,
+    "tarih": "2026-12-25",
+    "olusturulma_zamani": "2026-12-25 13:57:31",
+    "tahmini_okuma_suresi_saniye": 449,
     "tahmini_okuma_suresi_dakika": 7.5
   },
-  "spiker_metni": "[AÇILIŞ]\nİyi günler. 2026-12-24 tarihli Günlük Küresel ve Yerel Finans Bültenine hoş geldiniz. Bugün Borsa İstanbul'un TL ve Dolar bazlı teknik görünümünü, Es end Pi 500, altın, gümüş, TEFAS şampiyon fonları, kripto piyasasını ve iki haftalık ekonomik takvimi aktarıyoruz.\n\n[BIST 100 TL VE DOLAR BAZLI TEKNIK ANALIZ]\nBorsa İstanbul ile başlıyoruz. Borsa İstanbul yüz endeksi, günü yüzde 1 virgül 31 artışla 11092 puan seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 85, aylıkta yüzde 4 virgül 10 (artış), yılbaşından itibaren yüzde 1 virgül 50 (azalış) ve son bir yılda yüzde 2 virgül 18 değişim kaydetti. Borsa İstanbul otuz endeksi, günü yüzde 1 virgül 26 artışla 14068 puan seviyesinde tamamladı. Borsa İstanbul bankacılık endeksi, günü yüzde 2 virgül 97 artışla 14813 puan seviyesinde tamamladı. Borsa İstanbul sınai endeksi, günü yüzde 1 virgül 34 artışla 12843 puan seviyesinde tamamladı. Dolar bazında Borsa İstanbul yüz endeksi 214 virgül 98 dolar seviyesindedir. Teknik analizde son bir yılın dolar zirvesi olan 333 virgül 44 dolardan yüzde 35 virgül 5 aşağıda, bir yıllık dolar tabanı olan 208 virgül 99 dolardan ise yüzde 2 virgül 9 yukarıda işlem görüyor. İki yüz günlük dolar ortalaması 277 virgül 47 dolar, Ar Es Ay göstergesi ise 47 virgül 2 seviyesindedir.\n\n[S&P 500, ALTIN, GÜMÜŞ VE KORKU/AÇGÖZLÜLÜK ENDEKSLERI]\nKüresel endeksler ve kıymetli madenler cephesine geçiyoruz. Es end Pi beş yüz endeksi, günü yüzde 0 virgül 82 artışla 7378 virgül 44 puan seviyesinde tamamladı. Haftalık bazda yüzde 5 virgül 80, aylıkta yüzde 1 virgül 95 (artış), yılbaşından itibaren yüzde 7 virgül 79 (artış) ve son bir yılda yüzde 6 virgül 44 değişim kaydetti. Nazdak teknoloji endeksi, günü yüzde 1 virgül 14 artışla 25029 puan seviyesinde tamamladı. Ons altın, günü yüzde 1 virgül 20 artışla 3661 virgül 90 USD seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 95, aylıkta yüzde 2 virgül 81 (artış), yılbaşından itibaren yüzde 15 virgül 65 (azalış) ve son bir yılda yüzde 18 virgül 68 değişim kaydetti. Ons gümüş, günü yüzde 2 virgül 98 artışla 42 virgül 70 USD seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 45, aylıkta yüzde 4 virgül 75 (artış), yılbaşından itibaren yüzde 39 virgül 12 (azalış) ve son bir yılda yüzde 39 virgül 89 değişim kaydetti. Türk Lirası bazında günlük fiyatlarda Gram Altın 6074 virgül 78 Türk Lirası, Gram Gümüş ise 70 virgül 83 Türk Lirası seviyesindedir. Altın Gümüş oranı ise 85 virgül 77 düzeyindedir. Korku ve Açgözlülük endeksleri; S&P 500 (ABD Borsası) için 49 puan ile Nötr, Altın (Ons Gold) için 34 puan ile Korku, Kripto Piyasası (BTC & Genel) için 13 puan ile Aşırı Korku bölgesine işaret ediyor.\n\n[TEFAS DÖNEMSEL EN ÇOK KAZANDIRAN FONLAR]\nTEFAS yatırım fonlarında dönemsel bazda en çok kazandıran fonlar şöyle: Son bir günde lider fon, Yerli Hisse Senedi (BIST) Kapsamı içinden yüzde 2 virgül 42 getiri ile İş Portföy BIST Teknoloji Ağırlıklı Sınırlamalı Endeks Hisse Senedi Fonu (TI2) oldu. Son bir haftada lider fon, Altın & Kıymetli Madenler Kapsamı içinden yüzde 6 virgül 80 getiri ile Ak Portföy Gümüş Fon Sepeti Fonu (GUM) oldu. Son bir ayda lider fon, Altın & Kıymetli Madenler Kapsamı içinden yüzde 11 virgül 40 getiri ile Ak Portföy Gümüş Fon Sepeti Fonu (GUM) oldu. Yılbaşından itibaren lider fon, Yerli Hisse Senedi (BIST) Kapsamı içinden yüzde 58 virgül 40 getiri ile İstanbul Portföy Üçüncü Hisse Senedi Fonu (Hisse Yoğun) (IIH) oldu. Son bir yılda lider fon, Yerli Hisse Senedi (BIST) Kapsamı içinden yüzde 74 virgül 50 getiri ile İstanbul Portföy Üçüncü Hisse Senedi Fonu (Hisse Yoğun) (IIH) oldu.\n\n[KRIPTO, TAHVIL, DÖVIZ VE EMTIA PIYASALARI]\nKripto para piyasasının toplam büyüklüğü 1 virgül 80 trilyon dolar, Bitkoin dominansı ise yüzde 54 virgül 04 seviyesinde. Bitkoin, günü yüzde 2 virgül 74 artışla 48288 USD seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 64, aylıkta yüzde 8 virgül 48 (azalış), yılbaşından itibaren yüzde 44 virgül 82 (azalış) ve son bir yılda yüzde 44 virgül 88 değişim kaydetti. Eteryum, günü yüzde 2 virgül 89 artışla 1568 virgül 18 USD seviyesinde tamamladı. Ripıl İks Ar Pi, günü yüzde 1 virgül 81 artışla 0 virgül 79 USD seviyesinde tamamladı. Dolar Türk Lirası kuru, günü yüzde 0 virgül 22 artışla 51 virgül 60 TL seviyesinde tamamladı. Euro Türk Lirası kuru, günü yüzde 0 virgül 08 yatay seyirle 55 virgül 21 TL seviyesinde tamamladı. Euro Dolar paritesi, günü yüzde 0 virgül 12 düşüşle 1 virgül 07 USD seviyesinde tamamladı. Küresel Dolar Endeksi Diksiy, günü yüzde 0 virgül 11 düşüşle 106 virgül 26 puan seviyesinde tamamladı. Amerika beş yıllık tahvil faizi, günü yüzde 0 virgül 33 artışla 4 virgül 87 % seviyesinde tamamladı. Amerika on yıllık tahvil faizi, günü yüzde 0 virgül 34 artışla 5 virgül 03 % seviyesinde tamamladı. Amerika otuz yıllık tahvil faizi, günü yüzde 0 virgül 30 artışla 5 virgül 43 % seviyesinde tamamladı. Türkiye iki yıllık gösterge tahvil faizi, günü yüzde 0 yatay seyirle 38 virgül 28 % seviyesinde tamamladı. Türkiye on yıllık tahvil faizi, günü yüzde 0 virgül 09 yatay seyirle 34 virgül 79 % seviyesinde tamamladı. Brent petrol, günü yüzde 2 virgül 50 düşüşle 88 virgül 38 USD seviyesinde tamamladı. Bakır, günü yüzde 1 virgül 85 artışla 5 virgül 51 USD seviyesinde tamamladı. Buğday, günü yüzde 0 virgül 05 yatay seyirle 553 virgül 50 cent seviyesinde tamamladı. Kahve, günü yüzde 0 virgül 54 düşüşle 293 virgül 85 cent seviyesinde tamamladı.\n\n[EKONOMIK TAKVIM (BUGÜN, BU HAFTA VE GELECEK HAFTA)]\nABD ve Türkiye ekonomik takviminde öne çıkan başlıklar: Bugün Türkiye (TCMB) tarafında TCMB Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri takip edildi; açıklanan veri -, beklenti -. Bu haftanın kalanında ABD (Fed/Makro) Çekirdek PCE Enflasyon Endeksi (Aylık), ABD (Fed/Makro) GSYH Büyüme Oranı (Çeyreklik) verileri izlenecek. Gelecek haftanın kritik gündeminde ise 2026-12-31 tarihinde Türkiye (TCMB) TCMB Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri yer alıyor.\n\n[OTORITE AÇIKLAMALARI, KONUT/ARAÇ İSTATISTIKLERI VE KAPANIŞ]\nFinans otoriteleri, bankalar ve reel sektör istatistiklerinden son başlıklar: Foreks.com: TCMB'den enflasyon ve faiz mesajı: Gerekirse para politikası sıkılaştırılacak. Cumhuriyet: Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar. Bloomberght: TCMB, 2027 Para Politikası Metni'ni yayımladı. Ekonomim: TCMB'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, PPK 8 kez toplanacak. İstanbul Ticaret Gazetesi: Japonya Merkez Bankası'ndan faiz artırımı sinyali! BoJ tutanaklarında yüzde 3 enflasyon uyarısı. TÜİK, Denizli’de konut satış rakamlarını açıkladı. Konut satışlarında büyük düşüş. TÜİK rakamları açıkladı. Otomobil ve Hafif Ticari Araç Satışları Kasımda Yüzde 29.3 Düştü. Otomobil satışları kasımda yüzde 29,30 geriledi: Kasım 2026 ODMD verileri. Bültenimizin sonuna geldik. İyi ve kazançlı günler dileriz.",
+  "spiker_metni": "[AÇILIŞ]\nİyi günler. 2026-12-25 tarihli Günlük Küresel ve Yerel Finans Bültenine hoş geldiniz. Bugün Borsa İstanbul'un TL ve Dolar bazlı teknik görünümünü, Es end Pi 500, altın, gümüş, TEFAS şampiyon fonları, kripto piyasasını ve iki haftalık ekonomik takvimi aktarıyoruz.\n\n[BIST 100 TL VE DOLAR BAZLI TEKNIK ANALIZ]\nBorsa İstanbul ile başlıyoruz. Borsa İstanbul yüz endeksi, günü yüzde 0 virgül 28 düşüşle 11063 puan seviyesinde tamamladı. Haftalık bazda yüzde 0 virgül 48, aylıkta yüzde 2 virgül 98 (artış), yılbaşından itibaren yüzde 1 virgül 76 (azalış) ve son bir yılda yüzde 2 virgül 05 değişim kaydetti. Borsa İstanbul otuz endeksi, günü yüzde 0 virgül 49 düşüşle 14003 puan seviyesinde tamamladı. Borsa İstanbul bankacılık endeksi, günü yüzde 0 virgül 59 artışla 14899 puan seviyesinde tamamladı. Borsa İstanbul sınai endeksi, günü yüzde 0 virgül 52 düşüşle 12780 puan seviyesinde tamamladı. Dolar bazında Borsa İstanbul yüz endeksi 214 virgül 35 dolar seviyesindedir. Teknik analizde son bir yılın dolar zirvesi olan 333 virgül 44 dolardan yüzde 35 virgül 7 aşağıda, bir yıllık dolar tabanı olan 208 virgül 99 dolardan ise yüzde 2 virgül 6 yukarıda işlem görüyor. İki yüz günlük dolar ortalaması 277 virgül 10 dolar, Ar Es Ay göstergesi ise 46 virgül 3 seviyesindedir.\n\n[S&P 500, ALTIN, GÜMÜŞ VE KORKU/AÇGÖZLÜLÜK ENDEKSLERI]\nKüresel endeksler ve kıymetli madenler cephesine geçiyoruz. Es end Pi beş yüz endeksi, günü yüzde 0 virgül 71 artışla 7430 virgül 93 puan seviyesinde tamamladı. Haftalık bazda yüzde 3 virgül 26, aylıkta yüzde 3 virgül 19 (artış), yılbaşından itibaren yüzde 8 virgül 55 (artış) ve son bir yılda yüzde 7 virgül 23 değişim kaydetti. Nazdak teknoloji endeksi, günü yüzde 0 virgül 63 artışla 25187 puan seviyesinde tamamladı. Ons altın, günü yüzde 0 virgül 78 artışla 3646 virgül 70 USD seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 35, aylıkta yüzde 2 virgül 38 (artış), yılbaşından itibaren yüzde 16 (azalış) ve son bir yılda yüzde 19 virgül 90 değişim kaydetti. Ons gümüş, günü yüzde 2 virgül 32 artışla 42 virgül 42 USD seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 07, aylıkta yüzde 4 virgül 08 (artış), yılbaşından itibaren yüzde 39 virgül 51 (azalış) ve son bir yılda yüzde 44 virgül 53 değişim kaydetti. Türk Lirası bazında günlük fiyatlarda Gram Altın 6051 virgül 09 Türk Lirası, Gram Gümüş ise 70 virgül 40 Türk Lirası seviyesindedir. Altın Gümüş oranı ise 85 virgül 96 düzeyindedir. Korku ve Açgözlülük endeksleri; S&P 500 (ABD Borsası) için 54 puan ile Nötr, Altın (Ons Gold) için 33 puan ile Korku, Kripto Piyasası (BTC & Genel) için 15 puan ile Aşırı Korku bölgesine işaret ediyor.\n\n[TEFAS DÖNEMSEL EN ÇOK KAZANDIRAN FONLAR]\nTEFAS yatırım fonlarında dönemsel bazda en çok kazandıran fonlar şöyle: Son bir günde lider fon, Yerli Hisse Senedi (BIST) Kapsamı içinden yüzde 2 virgül 42 getiri ile İş Portföy BIST Teknoloji Ağırlıklı Sınırlamalı Endeks Hisse Senedi Fonu (TI2) oldu. Son bir haftada lider fon, Altın & Kıymetli Madenler Kapsamı içinden yüzde 6 virgül 80 getiri ile Ak Portföy Gümüş Fon Sepeti Fonu (GUM) oldu. Son bir ayda lider fon, Altın & Kıymetli Madenler Kapsamı içinden yüzde 11 virgül 40 getiri ile Ak Portföy Gümüş Fon Sepeti Fonu (GUM) oldu. Yılbaşından itibaren lider fon, Yerli Hisse Senedi (BIST) Kapsamı içinden yüzde 58 virgül 40 getiri ile İstanbul Portföy Üçüncü Hisse Senedi Fonu (Hisse Yoğun) (IIH) oldu. Son bir yılda lider fon, Yerli Hisse Senedi (BIST) Kapsamı içinden yüzde 74 virgül 50 getiri ile İstanbul Portföy Üçüncü Hisse Senedi Fonu (Hisse Yoğun) (IIH) oldu.\n\n[KRIPTO, TAHVIL, DÖVIZ VE EMTIA PIYASALARI]\nKripto para piyasasının toplam büyüklüğü 1 virgül 86 trilyon dolar, Bitkoin dominansı ise yüzde 54 virgül 67 seviyesinde. Bitkoin, günü yüzde 2 virgül 58 artışla 50455 USD seviyesinde tamamladı. Haftalık bazda yüzde 8 virgül 72, aylıkta yüzde 11 virgül 24 (artış), yılbaşından itibaren yüzde 42 virgül 34 (azalış) ve son bir yılda yüzde 42 virgül 16 değişim kaydetti. Eteryum, günü yüzde 3 virgül 45 artışla 1613 virgül 82 USD seviyesinde tamamladı. Ripıl İks Ar Pi, günü yüzde 1 virgül 85 artışla 0 virgül 83 USD seviyesinde tamamladı. Dolar Türk Lirası kuru, günü yüzde 0 virgül 01 yatay seyirle 51 virgül 61 TL seviyesinde tamamladı. Euro Türk Lirası kuru, günü yüzde 0 virgül 20 artışla 55 virgül 21 TL seviyesinde tamamladı. Euro Dolar paritesi, günü yüzde 0 virgül 39 artışla 1 virgül 07 USD seviyesinde tamamladı. Küresel Dolar Endeksi Diksiy, günü yüzde 0 virgül 29 düşüşle 106 virgül 06 puan seviyesinde tamamladı. Amerika beş yıllık tahvil faizi, günü yüzde 0 virgül 14 düşüşle 4 virgül 86 % seviyesinde tamamladı. Amerika on yıllık tahvil faizi, günü yüzde 0 yatay seyirle 5 virgül 03 % seviyesinde tamamladı. Amerika otuz yıllık tahvil faizi, günü yüzde 0 virgül 11 artışla 5 virgül 43 % seviyesinde tamamladı. Türkiye iki yıllık gösterge tahvil faizi, günü yüzde 0 virgül 37 düşüşle 38 virgül 01 % seviyesinde tamamladı. Türkiye on yıllık tahvil faizi, günü yüzde 0 virgül 14 artışla 34 virgül 68 % seviyesinde tamamladı. Brent petrol, günü yüzde 0 virgül 17 artışla 90 virgül 80 USD seviyesinde tamamladı. Bakır, günü yüzde 0 virgül 81 artışla 5 virgül 46 USD seviyesinde tamamladı. Buğday, günü yüzde 0 virgül 54 düşüşle 550 virgül 25 cent seviyesinde tamamladı. Kahve, günü yüzde 0 virgül 78 düşüşle 293 virgül 15 cent seviyesinde tamamladı.\n\n[EKONOMIK TAKVIM (BUGÜN, BU HAFTA VE GELECEK HAFTA)]\nABD ve Türkiye ekonomik takviminde öne çıkan başlıklar: Bu haftanın kalanında Türkiye (TCMB) TCMB Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri, ABD (Fed/Makro) Çekirdek PCE Enflasyon Endeksi (Aylık), ABD (Fed/Makro) GSYH Büyüme Oranı (Çeyreklik) verileri izlenecek. Gelecek haftanın kritik gündeminde ise 2027-01-07 tarihinde Türkiye (TCMB) TCMB Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri yer alıyor.\n\n[OTORITE AÇIKLAMALARI, KONUT/ARAÇ İSTATISTIKLERI VE KAPANIŞ]\nFinans otoriteleri, bankalar ve reel sektör istatistiklerinden son başlıklar: Cumhuriyet: Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar. Bloomberght: TCMB, 2027 Para Politikası Metni'ni yayımladı. İstanbul Ticaret Gazetesi: Japonya Merkez Bankası'ndan faiz artırımı sinyali! BoJ tutanaklarında yüzde 3 enflasyon uyarısı. Ekonomim: TCMB'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, PPK 8 kez toplanacak. gdh dijital: Merkez Bankası 2027 yol haritasını açıkladı! İşte faiz, enflasyon ve döviz politikası. TÜİK, Denizli’de konut satış rakamlarını açıkladı. TÜİK: Kasımda 130 bin 167 konut satıldı. Otomobil ve Hafif Ticari Araç Satışları Kasımda Yüzde 29.3 Düştü. Otomobil satışları kasımda yüzde 29,30 geriledi: Kasım 2026 ODMD verileri. Bültenimizin sonuna geldik. İyi ve kazançlı günler dileriz.",
   "tts_bolumleri": [
     {
       "bolum_id": "01_giris",
       "bolum_basligi": "Açılış",
-      "ham_metin": "İyi günler. 2026-12-24 tarihli Günlük Küresel ve Yerel Finans Bültenine hoş geldiniz. Bugün Borsa İstanbul'un TL ve Dolar bazlı teknik görünümünü, Es end Pi 500, altın, gümüş, TEFAS şampiyon fonları, kripto piyasasını ve iki haftalık ekonomik takvimi aktarıyoruz.",
-      "tts_okunus_metni": "İyi günler. 2026-12-24 tarihli Günlük Küresel ve Yerel Finans Bültenine hoş geldiniz. Bugün Borsa İstanbul'un Türk Lirası ve Dolar bazlı teknik görünümünü, Es end Pi 500, altın, gümüş, TEFAS şampiyon fonları, kripto piyasasını ve iki haftalık ekonomik takvimi aktarıyoruz.",
+      "ham_metin": "İyi günler. 2026-12-25 tarihli Günlük Küresel ve Yerel Finans Bültenine hoş geldiniz. Bugün Borsa İstanbul'un TL ve Dolar bazlı teknik görünümünü, Es end Pi 500, altın, gümüş, TEFAS şampiyon fonları, kripto piyasasını ve iki haftalık ekonomik takvimi aktarıyoruz.",
+      "tts_okunus_metni": "İyi günler. 2026-12-25 tarihli Günlük Küresel ve Yerel Finans Bültenine hoş geldiniz. Bugün Borsa İstanbul'un Türk Lirası ve Dolar bazlı teknik görünümünü, Es end Pi 500, altın, gümüş, TEFAS şampiyon fonları, kripto piyasasını ve iki haftalık ekonomik takvimi aktarıyoruz.",
       "tahmini_sure_saniye": 17
     },
     {
       "bolum_id": "02_bist_ve_teknik",
       "bolum_basligi": "BIST 100 TL ve Dolar Bazlı Teknik Analiz",
-      "ham_metin": "Borsa İstanbul ile başlıyoruz. Borsa İstanbul yüz endeksi, günü yüzde 1 virgül 31 artışla 11092 puan seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 85, aylıkta yüzde 4 virgül 10 (artış), yılbaşından itibaren yüzde 1 virgül 50 (azalış) ve son bir yılda yüzde 2 virgül 18 değişim kaydetti. Borsa İstanbul otuz endeksi, günü yüzde 1 virgül 26 artışla 14068 puan seviyesinde tamamladı. Borsa İstanbul bankacılık endeksi, günü yüzde 2 virgül 97 artışla 14813 puan seviyesinde tamamladı. Borsa İstanbul sınai endeksi, günü yüzde 1 virgül 34 artışla 12843 puan seviyesinde tamamladı. Dolar bazında Borsa İstanbul yüz endeksi 214 virgül 98 dolar seviyesindedir. Teknik analizde son bir yılın dolar zirvesi olan 333 virgül 44 dolardan yüzde 35 virgül 5 aşağıda, bir yıllık dolar tabanı olan 208 virgül 99 dolardan ise yüzde 2 virgül 9 yukarıda işlem görüyor. İki yüz günlük dolar ortalaması 277 virgül 47 dolar, Ar Es Ay göstergesi ise 47 virgül 2 seviyesindedir.",
-      "tts_okunus_metni": "Borsa İstanbul ile başlıyoruz. Borsa İstanbul yüz endeksi, günü yüzde 1 virgül 31 artışla 11092 puan seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 85, aylıkta yüzde 4 virgül 10 (artış), yılbaşından itibaren yüzde 1 virgül 50 (azalış) ve son bir yılda yüzde 2 virgül 18 değişim kaydetti. Borsa İstanbul otuz endeksi, günü yüzde 1 virgül 26 artışla 14068 puan seviyesinde tamamladı. Borsa İstanbul bankacılık endeksi, günü yüzde 2 virgül 97 artışla 14813 puan seviyesinde tamamladı. Borsa İstanbul sınai endeksi, günü yüzde 1 virgül 34 artışla 12843 puan seviyesinde tamamladı. Dolar bazında Borsa İstanbul yüz endeksi 214 virgül 98 dolar seviyesindedir. Teknik analizde son bir yılın dolar zirvesi olan 333 virgül 44 dolardan yüzde 35 virgül 5 aşağıda, bir yıllık dolar tabanı olan 208 virgül 99 dolardan ise yüzde 2 virgül 9 yukarıda işlem görüyor. İki yüz günlük dolar ortalaması 277 virgül 47 dolar, Ar Es Ay göstergesi ise 47 virgül 2 seviyesindedir.",
+      "ham_metin": "Borsa İstanbul ile başlıyoruz. Borsa İstanbul yüz endeksi, günü yüzde 0 virgül 28 düşüşle 11063 puan seviyesinde tamamladı. Haftalık bazda yüzde 0 virgül 48, aylıkta yüzde 2 virgül 98 (artış), yılbaşından itibaren yüzde 1 virgül 76 (azalış) ve son bir yılda yüzde 2 virgül 05 değişim kaydetti. Borsa İstanbul otuz endeksi, günü yüzde 0 virgül 49 düşüşle 14003 puan seviyesinde tamamladı. Borsa İstanbul bankacılık endeksi, günü yüzde 0 virgül 59 artışla 14899 puan seviyesinde tamamladı. Borsa İstanbul sınai endeksi, günü yüzde 0 virgül 52 düşüşle 12780 puan seviyesinde tamamladı. Dolar bazında Borsa İstanbul yüz endeksi 214 virgül 35 dolar seviyesindedir. Teknik analizde son bir yılın dolar zirvesi olan 333 virgül 44 dolardan yüzde 35 virgül 7 aşağıda, bir yıllık dolar tabanı olan 208 virgül 99 dolardan ise yüzde 2 virgül 6 yukarıda işlem görüyor. İki yüz günlük dolar ortalaması 277 virgül 10 dolar, Ar Es Ay göstergesi ise 46 virgül 3 seviyesindedir.",
+      "tts_okunus_metni": "Borsa İstanbul ile başlıyoruz. Borsa İstanbul yüz endeksi, günü yüzde 0 virgül 28 düşüşle 11063 puan seviyesinde tamamladı. Haftalık bazda yüzde 0 virgül 48, aylıkta yüzde 2 virgül 98 (artış), yılbaşından itibaren yüzde 1 virgül 76 (azalış) ve son bir yılda yüzde 2 virgül 05 değişim kaydetti. Borsa İstanbul otuz endeksi, günü yüzde 0 virgül 49 düşüşle 14003 puan seviyesinde tamamladı. Borsa İstanbul bankacılık endeksi, günü yüzde 0 virgül 59 artışla 14899 puan seviyesinde tamamladı. Borsa İstanbul sınai endeksi, günü yüzde 0 virgül 52 düşüşle 12780 puan seviyesinde tamamladı. Dolar bazında Borsa İstanbul yüz endeksi 214 virgül 35 dolar seviyesindedir. Teknik analizde son bir yılın dolar zirvesi olan 333 virgül 44 dolardan yüzde 35 virgül 7 aşağıda, bir yıllık dolar tabanı olan 208 virgül 99 dolardan ise yüzde 2 virgül 6 yukarıda işlem görüyor. İki yüz günlük dolar ortalaması 277 virgül 10 dolar, Ar Es Ay göstergesi ise 46 virgül 3 seviyesindedir.",
       "tahmini_sure_saniye": 68
     },
     {
       "bolum_id": "03_sp500_altin_duyarlilik",
       "bolum_basligi": "S&P 500, Altın, Gümüş ve Korku/Açgözlülük Endeksleri",
-      "ham_metin": "Küresel endeksler ve kıymetli madenler cephesine geçiyoruz. Es end Pi beş yüz endeksi, günü yüzde 0 virgül 82 artışla 7378 virgül 44 puan seviyesinde tamamladı. Haftalık bazda yüzde 5 virgül 80, aylıkta yüzde 1 virgül 95 (artış), yılbaşından itibaren yüzde 7 virgül 79 (artış) ve son bir yılda yüzde 6 virgül 44 değişim kaydetti. Nazdak teknoloji endeksi, günü yüzde 1 virgül 14 artışla 25029 puan seviyesinde tamamladı. Ons altın, günü yüzde 1 virgül 20 artışla 3661 virgül 90 USD seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 95, aylıkta yüzde 2 virgül 81 (artış), yılbaşından itibaren yüzde 15 virgül 65 (azalış) ve son bir yılda yüzde 18 virgül 68 değişim kaydetti. Ons gümüş, günü yüzde 2 virgül 98 artışla 42 virgül 70 USD seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 45, aylıkta yüzde 4 virgül 75 (artış), yılbaşından itibaren yüzde 39 virgül 12 (azalış) ve son bir yılda yüzde 39 virgül 89 değişim kaydetti. Türk Lirası bazında günlük fiyatlarda Gram Altın 6074 virgül 78 Türk Lirası, Gram Gümüş ise 70 virgül 83 Türk Lirası seviyesindedir. Altın Gümüş oranı ise 85 virgül 77 düzeyindedir. Korku ve Açgözlülük endeksleri; S&P 500 (ABD Borsası) için 49 puan ile Nötr, Altın (Ons Gold) için 34 puan ile Korku, Kripto Piyasası (BTC & Genel) için 13 puan ile Aşırı Korku bölgesine işaret ediyor.",
-      "tts_okunus_metni": "Küresel endeksler ve kıymetli madenler cephesine geçiyoruz. Es end Pi beş yüz endeksi, günü yüzde 0 virgül 82 artışla 7378 virgül 44 puan seviyesinde tamamladı. Haftalık bazda yüzde 5 virgül 80, aylıkta yüzde 1 virgül 95 (artış), yılbaşından itibaren yüzde 7 virgül 79 (artış) ve son bir yılda yüzde 6 virgül 44 değişim kaydetti. Nazdak teknoloji endeksi, günü yüzde 1 virgül 14 artışla 25029 puan seviyesinde tamamladı. Ons altın, günü yüzde 1 virgül 20 artışla 3661 virgül 90 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 95, aylıkta yüzde 2 virgül 81 (artış), yılbaşından itibaren yüzde 15 virgül 65 (azalış) ve son bir yılda yüzde 18 virgül 68 değişim kaydetti. Ons gümüş, günü yüzde 2 virgül 98 artışla 42 virgül 70 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 45, aylıkta yüzde 4 virgül 75 (artış), yılbaşından itibaren yüzde 39 virgül 12 (azalış) ve son bir yılda yüzde 39 virgül 89 değişim kaydetti. Türk Lirası bazında günlük fiyatlarda Gram Altın 6074 virgül 78 Türk Lirası, Gram Gümüş ise 70 virgül 83 Türk Lirası seviyesindedir. Altın Gümüş oranı ise 85 virgül 77 düzeyindedir. Korku ve Açgözlülük endeksleri; Es end Pi 500 (ABD Borsası) için 49 puan ile Nötr, Altın (Ons Gold) için 34 puan ile Korku, Kripto Piyasası (Bitkoin & Genel) için 13 puan ile Aşırı Korku bölgesine işaret ediyor.",
+      "ham_metin": "Küresel endeksler ve kıymetli madenler cephesine geçiyoruz. Es end Pi beş yüz endeksi, günü yüzde 0 virgül 71 artışla 7430 virgül 93 puan seviyesinde tamamladı. Haftalık bazda yüzde 3 virgül 26, aylıkta yüzde 3 virgül 19 (artış), yılbaşından itibaren yüzde 8 virgül 55 (artış) ve son bir yılda yüzde 7 virgül 23 değişim kaydetti. Nazdak teknoloji endeksi, günü yüzde 0 virgül 63 artışla 25187 puan seviyesinde tamamladı. Ons altın, günü yüzde 0 virgül 78 artışla 3646 virgül 70 USD seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 35, aylıkta yüzde 2 virgül 38 (artış), yılbaşından itibaren yüzde 16 (azalış) ve son bir yılda yüzde 19 virgül 90 değişim kaydetti. Ons gümüş, günü yüzde 2 virgül 32 artışla 42 virgül 42 USD seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 07, aylıkta yüzde 4 virgül 08 (artış), yılbaşından itibaren yüzde 39 virgül 51 (azalış) ve son bir yılda yüzde 44 virgül 53 değişim kaydetti. Türk Lirası bazında günlük fiyatlarda Gram Altın 6051 virgül 09 Türk Lirası, Gram Gümüş ise 70 virgül 40 Türk Lirası seviyesindedir. Altın Gümüş oranı ise 85 virgül 96 düzeyindedir. Korku ve Açgözlülük endeksleri; S&P 500 (ABD Borsası) için 54 puan ile Nötr, Altın (Ons Gold) için 33 puan ile Korku, Kripto Piyasası (BTC & Genel) için 15 puan ile Aşırı Korku bölgesine işaret ediyor.",
+      "tts_okunus_metni": "Küresel endeksler ve kıymetli madenler cephesine geçiyoruz. Es end Pi beş yüz endeksi, günü yüzde 0 virgül 71 artışla 7430 virgül 93 puan seviyesinde tamamladı. Haftalık bazda yüzde 3 virgül 26, aylıkta yüzde 3 virgül 19 (artış), yılbaşından itibaren yüzde 8 virgül 55 (artış) ve son bir yılda yüzde 7 virgül 23 değişim kaydetti. Nazdak teknoloji endeksi, günü yüzde 0 virgül 63 artışla 25187 puan seviyesinde tamamladı. Ons altın, günü yüzde 0 virgül 78 artışla 3646 virgül 70 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 35, aylıkta yüzde 2 virgül 38 (artış), yılbaşından itibaren yüzde 16 (azalış) ve son bir yılda yüzde 19 virgül 90 değişim kaydetti. Ons gümüş, günü yüzde 2 virgül 32 artışla 42 virgül 42 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 07, aylıkta yüzde 4 virgül 08 (artış), yılbaşından itibaren yüzde 39 virgül 51 (azalış) ve son bir yılda yüzde 44 virgül 53 değişim kaydetti. Türk Lirası bazında günlük fiyatlarda Gram Altın 6051 virgül 09 Türk Lirası, Gram Gümüş ise 70 virgül 40 Türk Lirası seviyesindedir. Altın Gümüş oranı ise 85 virgül 96 düzeyindedir. Korku ve Açgözlülük endeksleri; Es end Pi 500 (ABD Borsası) için 54 puan ile Nötr, Altın (Ons Gold) için 33 puan ile Korku, Kripto Piyasası (Bitkoin & Genel) için 15 puan ile Aşırı Korku bölgesine işaret ediyor.",
       "tahmini_sure_saniye": 96
     },
     {
@@ -39,29 +39,29 @@ window.LATEST_FINANCE_REPORT = {
     {
       "bolum_id": "05_kripto_tahvil_emtia",
       "bolum_basligi": "Kripto, Tahvil, Döviz ve Emtia Piyasaları",
-      "ham_metin": "Kripto para piyasasının toplam büyüklüğü 1 virgül 80 trilyon dolar, Bitkoin dominansı ise yüzde 54 virgül 04 seviyesinde. Bitkoin, günü yüzde 2 virgül 74 artışla 48288 USD seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 64, aylıkta yüzde 8 virgül 48 (azalış), yılbaşından itibaren yüzde 44 virgül 82 (azalış) ve son bir yılda yüzde 44 virgül 88 değişim kaydetti. Eteryum, günü yüzde 2 virgül 89 artışla 1568 virgül 18 USD seviyesinde tamamladı. Ripıl İks Ar Pi, günü yüzde 1 virgül 81 artışla 0 virgül 79 USD seviyesinde tamamladı. Dolar Türk Lirası kuru, günü yüzde 0 virgül 22 artışla 51 virgül 60 TL seviyesinde tamamladı. Euro Türk Lirası kuru, günü yüzde 0 virgül 08 yatay seyirle 55 virgül 21 TL seviyesinde tamamladı. Euro Dolar paritesi, günü yüzde 0 virgül 12 düşüşle 1 virgül 07 USD seviyesinde tamamladı. Küresel Dolar Endeksi Diksiy, günü yüzde 0 virgül 11 düşüşle 106 virgül 26 puan seviyesinde tamamladı. Amerika beş yıllık tahvil faizi, günü yüzde 0 virgül 33 artışla 4 virgül 87 % seviyesinde tamamladı. Amerika on yıllık tahvil faizi, günü yüzde 0 virgül 34 artışla 5 virgül 03 % seviyesinde tamamladı. Amerika otuz yıllık tahvil faizi, günü yüzde 0 virgül 30 artışla 5 virgül 43 % seviyesinde tamamladı. Türkiye iki yıllık gösterge tahvil faizi, günü yüzde 0 yatay seyirle 38 virgül 28 % seviyesinde tamamladı. Türkiye on yıllık tahvil faizi, günü yüzde 0 virgül 09 yatay seyirle 34 virgül 79 % seviyesinde tamamladı. Brent petrol, günü yüzde 2 virgül 50 düşüşle 88 virgül 38 USD seviyesinde tamamladı. Bakır, günü yüzde 1 virgül 85 artışla 5 virgül 51 USD seviyesinde tamamladı. Buğday, günü yüzde 0 virgül 05 yatay seyirle 553 virgül 50 cent seviyesinde tamamladı. Kahve, günü yüzde 0 virgül 54 düşüşle 293 virgül 85 cent seviyesinde tamamladı.",
-      "tts_okunus_metni": "Kripto para piyasasının toplam büyüklüğü 1 virgül 80 trilyon dolar, Bitkoin dominansı ise yüzde 54 virgül 04 seviyesinde. Bitkoin, günü yüzde 2 virgül 74 artışla 48288 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 64, aylıkta yüzde 8 virgül 48 (azalış), yılbaşından itibaren yüzde 44 virgül 82 (azalış) ve son bir yılda yüzde 44 virgül 88 değişim kaydetti. Eteryum, günü yüzde 2 virgül 89 artışla 1568 virgül 18 Dolar seviyesinde tamamladı. Ripıl İks Ar Pi, günü yüzde 1 virgül 81 artışla 0 virgül 79 Dolar seviyesinde tamamladı. Dolar Türk Lirası kuru, günü yüzde 0 virgül 22 artışla 51 virgül 60 Türk Lirası seviyesinde tamamladı. Euro Türk Lirası kuru, günü yüzde 0 virgül 08 yatay seyirle 55 virgül 21 Türk Lirası seviyesinde tamamladı. Euro Dolar paritesi, günü yüzde 0 virgül 12 düşüşle 1 virgül 07 Dolar seviyesinde tamamladı. Küresel Dolar Endeksi Diksiy, günü yüzde 0 virgül 11 düşüşle 106 virgül 26 puan seviyesinde tamamladı. Amerika beş yıllık tahvil faizi, günü yüzde 0 virgül 33 artışla 4 virgül 87 % seviyesinde tamamladı. Amerika on yıllık tahvil faizi, günü yüzde 0 virgül 34 artışla 5 virgül 03 % seviyesinde tamamladı. Amerika otuz yıllık tahvil faizi, günü yüzde 0 virgül 30 artışla 5 virgül 43 % seviyesinde tamamladı. Türkiye iki yıllık gösterge tahvil faizi, günü yüzde 0 yatay seyirle 38 virgül 28 % seviyesinde tamamladı. Türkiye on yıllık tahvil faizi, günü yüzde 0 virgül 09 yatay seyirle 34 virgül 79 % seviyesinde tamamladı. Brent petrol, günü yüzde 2 virgül 50 düşüşle 88 virgül 38 Dolar seviyesinde tamamladı. Bakır, günü yüzde 1 virgül 85 artışla 5 virgül 51 Dolar seviyesinde tamamladı. Buğday, günü yüzde 0 virgül 05 yatay seyirle 553 virgül 50 cent seviyesinde tamamladı. Kahve, günü yüzde 0 virgül 54 düşüşle 293 virgül 85 cent seviyesinde tamamladı.",
-      "tahmini_sure_saniye": 129
+      "ham_metin": "Kripto para piyasasının toplam büyüklüğü 1 virgül 86 trilyon dolar, Bitkoin dominansı ise yüzde 54 virgül 67 seviyesinde. Bitkoin, günü yüzde 2 virgül 58 artışla 50455 USD seviyesinde tamamladı. Haftalık bazda yüzde 8 virgül 72, aylıkta yüzde 11 virgül 24 (artış), yılbaşından itibaren yüzde 42 virgül 34 (azalış) ve son bir yılda yüzde 42 virgül 16 değişim kaydetti. Eteryum, günü yüzde 3 virgül 45 artışla 1613 virgül 82 USD seviyesinde tamamladı. Ripıl İks Ar Pi, günü yüzde 1 virgül 85 artışla 0 virgül 83 USD seviyesinde tamamladı. Dolar Türk Lirası kuru, günü yüzde 0 virgül 01 yatay seyirle 51 virgül 61 TL seviyesinde tamamladı. Euro Türk Lirası kuru, günü yüzde 0 virgül 20 artışla 55 virgül 21 TL seviyesinde tamamladı. Euro Dolar paritesi, günü yüzde 0 virgül 39 artışla 1 virgül 07 USD seviyesinde tamamladı. Küresel Dolar Endeksi Diksiy, günü yüzde 0 virgül 29 düşüşle 106 virgül 06 puan seviyesinde tamamladı. Amerika beş yıllık tahvil faizi, günü yüzde 0 virgül 14 düşüşle 4 virgül 86 % seviyesinde tamamladı. Amerika on yıllık tahvil faizi, günü yüzde 0 yatay seyirle 5 virgül 03 % seviyesinde tamamladı. Amerika otuz yıllık tahvil faizi, günü yüzde 0 virgül 11 artışla 5 virgül 43 % seviyesinde tamamladı. Türkiye iki yıllık gösterge tahvil faizi, günü yüzde 0 virgül 37 düşüşle 38 virgül 01 % seviyesinde tamamladı. Türkiye on yıllık tahvil faizi, günü yüzde 0 virgül 14 artışla 34 virgül 68 % seviyesinde tamamladı. Brent petrol, günü yüzde 0 virgül 17 artışla 90 virgül 80 USD seviyesinde tamamladı. Bakır, günü yüzde 0 virgül 81 artışla 5 virgül 46 USD seviyesinde tamamladı. Buğday, günü yüzde 0 virgül 54 düşüşle 550 virgül 25 cent seviyesinde tamamladı. Kahve, günü yüzde 0 virgül 78 düşüşle 293 virgül 15 cent seviyesinde tamamladı.",
+      "tts_okunus_metni": "Kripto para piyasasının toplam büyüklüğü 1 virgül 86 trilyon dolar, Bitkoin dominansı ise yüzde 54 virgül 67 seviyesinde. Bitkoin, günü yüzde 2 virgül 58 artışla 50455 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 8 virgül 72, aylıkta yüzde 11 virgül 24 (artış), yılbaşından itibaren yüzde 42 virgül 34 (azalış) ve son bir yılda yüzde 42 virgül 16 değişim kaydetti. Eteryum, günü yüzde 3 virgül 45 artışla 1613 virgül 82 Dolar seviyesinde tamamladı. Ripıl İks Ar Pi, günü yüzde 1 virgül 85 artışla 0 virgül 83 Dolar seviyesinde tamamladı. Dolar Türk Lirası kuru, günü yüzde 0 virgül 01 yatay seyirle 51 virgül 61 Türk Lirası seviyesinde tamamladı. Euro Türk Lirası kuru, günü yüzde 0 virgül 20 artışla 55 virgül 21 Türk Lirası seviyesinde tamamladı. Euro Dolar paritesi, günü yüzde 0 virgül 39 artışla 1 virgül 07 Dolar seviyesinde tamamladı. Küresel Dolar Endeksi Diksiy, günü yüzde 0 virgül 29 düşüşle 106 virgül 06 puan seviyesinde tamamladı. Amerika beş yıllık tahvil faizi, günü yüzde 0 virgül 14 düşüşle 4 virgül 86 % seviyesinde tamamladı. Amerika on yıllık tahvil faizi, günü yüzde 0 yatay seyirle 5 virgül 03 % seviyesinde tamamladı. Amerika otuz yıllık tahvil faizi, günü yüzde 0 virgül 11 artışla 5 virgül 43 % seviyesinde tamamladı. Türkiye iki yıllık gösterge tahvil faizi, günü yüzde 0 virgül 37 düşüşle 38 virgül 01 % seviyesinde tamamladı. Türkiye on yıllık tahvil faizi, günü yüzde 0 virgül 14 artışla 34 virgül 68 % seviyesinde tamamladı. Brent petrol, günü yüzde 0 virgül 17 artışla 90 virgül 80 Dolar seviyesinde tamamladı. Bakır, günü yüzde 0 virgül 81 artışla 5 virgül 46 Dolar seviyesinde tamamladı. Buğday, günü yüzde 0 virgül 54 düşüşle 550 virgül 25 cent seviyesinde tamamladı. Kahve, günü yüzde 0 virgül 78 düşüşle 293 virgül 15 cent seviyesinde tamamladı.",
+      "tahmini_sure_saniye": 128
     },
     {
       "bolum_id": "06_ekonomik_takvim",
       "bolum_basligi": "Ekonomik Takvim (Bugün, Bu Hafta ve Gelecek Hafta)",
-      "ham_metin": "ABD ve Türkiye ekonomik takviminde öne çıkan başlıklar: Bugün Türkiye (TCMB) tarafında TCMB Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri takip edildi; açıklanan veri -, beklenti -. Bu haftanın kalanında ABD (Fed/Makro) Çekirdek PCE Enflasyon Endeksi (Aylık), ABD (Fed/Makro) GSYH Büyüme Oranı (Çeyreklik) verileri izlenecek. Gelecek haftanın kritik gündeminde ise 2026-12-31 tarihinde Türkiye (TCMB) TCMB Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri yer alıyor.",
-      "tts_okunus_metni": "ABD ve Türkiye ekonomik takviminde öne çıkan başlıklar: Bugün Türkiye (Türkiye Cumhuriyet Merkez Bankası) tarafında Türkiye Cumhuriyet Merkez Bankası Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri takip edildi; açıklanan veri -, beklenti -. Bu haftanın kalanında ABD (Amerikan Merkez Bankası Fed/Makro) Çekirdek PCE Enflasyon Endeksi (Aylık), ABD (Amerikan Merkez Bankası Fed/Makro) Gayri Safi Yurt İçi Hasıla Büyüme Oranı (Çeyreklik) verileri izlenecek. Gelecek haftanın kritik gündeminde ise 2026-12-31 tarihinde Türkiye (Türkiye Cumhuriyet Merkez Bankası) Türkiye Cumhuriyet Merkez Bankası Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri yer alıyor.",
-      "tahmini_sure_saniye": 29
+      "ham_metin": "ABD ve Türkiye ekonomik takviminde öne çıkan başlıklar: Bu haftanın kalanında Türkiye (TCMB) TCMB Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri, ABD (Fed/Makro) Çekirdek PCE Enflasyon Endeksi (Aylık), ABD (Fed/Makro) GSYH Büyüme Oranı (Çeyreklik) verileri izlenecek. Gelecek haftanın kritik gündeminde ise 2027-01-07 tarihinde Türkiye (TCMB) TCMB Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri yer alıyor.",
+      "tts_okunus_metni": "ABD ve Türkiye ekonomik takviminde öne çıkan başlıklar: Bu haftanın kalanında Türkiye (Türkiye Cumhuriyet Merkez Bankası) Türkiye Cumhuriyet Merkez Bankası Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri, ABD (Amerikan Merkez Bankası Fed/Makro) Çekirdek PCE Enflasyon Endeksi (Aylık), ABD (Amerikan Merkez Bankası Fed/Makro) Gayri Safi Yurt İçi Hasıla Büyüme Oranı (Çeyreklik) verileri izlenecek. Gelecek haftanın kritik gündeminde ise 2027-01-07 tarihinde Türkiye (Türkiye Cumhuriyet Merkez Bankası) Türkiye Cumhuriyet Merkez Bankası Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri yer alıyor.",
+      "tahmini_sure_saniye": 25
     },
     {
       "bolum_id": "07_haberler_ve_kapanis",
       "bolum_basligi": "Otorite Açıklamaları, Konut/Araç İstatistikleri ve Kapanış",
-      "ham_metin": "Finans otoriteleri, bankalar ve reel sektör istatistiklerinden son başlıklar: Foreks.com: TCMB'den enflasyon ve faiz mesajı: Gerekirse para politikası sıkılaştırılacak. Cumhuriyet: Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar. Bloomberght: TCMB, 2027 Para Politikası Metni'ni yayımladı. Ekonomim: TCMB'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, PPK 8 kez toplanacak. İstanbul Ticaret Gazetesi: Japonya Merkez Bankası'ndan faiz artırımı sinyali! BoJ tutanaklarında yüzde 3 enflasyon uyarısı. TÜİK, Denizli’de konut satış rakamlarını açıkladı. Konut satışlarında büyük düşüş. TÜİK rakamları açıkladı. Otomobil ve Hafif Ticari Araç Satışları Kasımda Yüzde 29.3 Düştü. Otomobil satışları kasımda yüzde 29,30 geriledi: Kasım 2026 ODMD verileri. Bültenimizin sonuna geldik. İyi ve kazançlı günler dileriz.",
-      "tts_okunus_metni": "Finans otoriteleri, bankalar ve reel sektör istatistiklerinden son başlıklar: Foreks.com: Türkiye Cumhuriyet Merkez Bankası'den enflasyon ve faiz mesajı: Gerekirse para politikası sıkılaştırılacak. Cumhuriyet: Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar. Bloomberght: Türkiye Cumhuriyet Merkez Bankası, 2027 Para Politikası Metni'ni yayımladı. Ekonomim: Türkiye Cumhuriyet Merkez Bankası'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, Para Politikası Kurulu 8 kez toplanacak. İstanbul Ticaret Gazetesi: Japonya Merkez Bankası'ndan faiz artırımı sinyali! BoJ tutanaklarında yüzde 3 enflasyon uyarısı. TÜİK, Denizli’de konut satış rakamlarını açıkladı. Konut satışlarında büyük düşüş. TÜİK rakamları açıkladı. Otomobil ve Hafif Ticari Araç Satışları Kasımda Yüzde 29 virgül 3 Düştü. Otomobil satışları kasımda yüzde 29 virgül 30 geriledi: Kasım 2026 Otomotiv Distribütörleri ve Mobilite Derneği verileri. Bültenimizin sonuna geldik. İyi ve kazançlı günler dileriz.",
-      "tahmini_sure_saniye": 50
+      "ham_metin": "Finans otoriteleri, bankalar ve reel sektör istatistiklerinden son başlıklar: Cumhuriyet: Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar. Bloomberght: TCMB, 2027 Para Politikası Metni'ni yayımladı. İstanbul Ticaret Gazetesi: Japonya Merkez Bankası'ndan faiz artırımı sinyali! BoJ tutanaklarında yüzde 3 enflasyon uyarısı. Ekonomim: TCMB'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, PPK 8 kez toplanacak. gdh dijital: Merkez Bankası 2027 yol haritasını açıkladı! İşte faiz, enflasyon ve döviz politikası. TÜİK, Denizli’de konut satış rakamlarını açıkladı. TÜİK: Kasımda 130 bin 167 konut satıldı. Otomobil ve Hafif Ticari Araç Satışları Kasımda Yüzde 29.3 Düştü. Otomobil satışları kasımda yüzde 29,30 geriledi: Kasım 2026 ODMD verileri. Bültenimizin sonuna geldik. İyi ve kazançlı günler dileriz.",
+      "tts_okunus_metni": "Finans otoriteleri, bankalar ve reel sektör istatistiklerinden son başlıklar: Cumhuriyet: Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar. Bloomberght: Türkiye Cumhuriyet Merkez Bankası, 2027 Para Politikası Metni'ni yayımladı. İstanbul Ticaret Gazetesi: Japonya Merkez Bankası'ndan faiz artırımı sinyali! BoJ tutanaklarında yüzde 3 enflasyon uyarısı. Ekonomim: Türkiye Cumhuriyet Merkez Bankası'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, Para Politikası Kurulu 8 kez toplanacak. gdh dijital: Merkez Bankası 2027 yol haritasını açıkladı! İşte faiz, enflasyon ve döviz politikası. TÜİK, Denizli’de konut satış rakamlarını açıkladı. TÜİK: Kasımda 130 bin 167 konut satıldı. Otomobil ve Hafif Ticari Araç Satışları Kasımda Yüzde 29 virgül 3 Düştü. Otomobil satışları kasımda yüzde 29 virgül 30 geriledi: Kasım 2026 Otomotiv Distribütörleri ve Mobilite Derneği verileri. Bültenimizin sonuna geldik. İyi ve kazançlı günler dileriz.",
+      "tahmini_sure_saniye": 52
     }
   ],
-  "tts_tam_metin": "İyi günler. 2026-12-24 tarihli Günlük Küresel ve Yerel Finans Bültenine hoş geldiniz. Bugün Borsa İstanbul'un Türk Lirası ve Dolar bazlı teknik görünümünü, Es end Pi 500, altın, gümüş, TEFAS şampiyon fonları, kripto piyasasını ve iki haftalık ekonomik takvimi aktarıyoruz.\n\nBorsa İstanbul ile başlıyoruz. Borsa İstanbul yüz endeksi, günü yüzde 1 virgül 31 artışla 11092 puan seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 85, aylıkta yüzde 4 virgül 10 (artış), yılbaşından itibaren yüzde 1 virgül 50 (azalış) ve son bir yılda yüzde 2 virgül 18 değişim kaydetti. Borsa İstanbul otuz endeksi, günü yüzde 1 virgül 26 artışla 14068 puan seviyesinde tamamladı. Borsa İstanbul bankacılık endeksi, günü yüzde 2 virgül 97 artışla 14813 puan seviyesinde tamamladı. Borsa İstanbul sınai endeksi, günü yüzde 1 virgül 34 artışla 12843 puan seviyesinde tamamladı. Dolar bazında Borsa İstanbul yüz endeksi 214 virgül 98 dolar seviyesindedir. Teknik analizde son bir yılın dolar zirvesi olan 333 virgül 44 dolardan yüzde 35 virgül 5 aşağıda, bir yıllık dolar tabanı olan 208 virgül 99 dolardan ise yüzde 2 virgül 9 yukarıda işlem görüyor. İki yüz günlük dolar ortalaması 277 virgül 47 dolar, Ar Es Ay göstergesi ise 47 virgül 2 seviyesindedir.\n\nKüresel endeksler ve kıymetli madenler cephesine geçiyoruz. Es end Pi beş yüz endeksi, günü yüzde 0 virgül 82 artışla 7378 virgül 44 puan seviyesinde tamamladı. Haftalık bazda yüzde 5 virgül 80, aylıkta yüzde 1 virgül 95 (artış), yılbaşından itibaren yüzde 7 virgül 79 (artış) ve son bir yılda yüzde 6 virgül 44 değişim kaydetti. Nazdak teknoloji endeksi, günü yüzde 1 virgül 14 artışla 25029 puan seviyesinde tamamladı. Ons altın, günü yüzde 1 virgül 20 artışla 3661 virgül 90 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 95, aylıkta yüzde 2 virgül 81 (artış), yılbaşından itibaren yüzde 15 virgül 65 (azalış) ve son bir yılda yüzde 18 virgül 68 değişim kaydetti. Ons gümüş, günü yüzde 2 virgül 98 artışla 42 virgül 70 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 1 virgül 45, aylıkta yüzde 4 virgül 75 (artış), yılbaşından itibaren yüzde 39 virgül 12 (azalış) ve son bir yılda yüzde 39 virgül 89 değişim kaydetti. Türk Lirası bazında günlük fiyatlarda Gram Altın 6074 virgül 78 Türk Lirası, Gram Gümüş ise 70 virgül 83 Türk Lirası seviyesindedir. Altın Gümüş oranı ise 85 virgül 77 düzeyindedir. Korku ve Açgözlülük endeksleri; Es end Pi 500 (ABD Borsası) için 49 puan ile Nötr, Altın (Ons Gold) için 34 puan ile Korku, Kripto Piyasası (Bitkoin & Genel) için 13 puan ile Aşırı Korku bölgesine işaret ediyor.\n\nTEFAS yatırım fonlarında dönemsel bazda en çok kazandıran fonlar şöyle: Son bir günde lider fon, Yerli Hisse Senedi (Borsa İstanbul) Kapsamı içinden yüzde 2 virgül 42 getiri ile İş Portföy Borsa İstanbul Teknoloji Ağırlıklı Sınırlamalı Endeks Hisse Senedi Fonu (TI2) oldu. Son bir haftada lider fon, Altın & Kıymetli Madenler Kapsamı içinden yüzde 6 virgül 80 getiri ile Ak Portföy Gümüş Fon Sepeti Fonu (GUM) oldu. Son bir ayda lider fon, Altın & Kıymetli Madenler Kapsamı içinden yüzde 11 virgül 40 getiri ile Ak Portföy Gümüş Fon Sepeti Fonu (GUM) oldu. Yılbaşından itibaren lider fon, Yerli Hisse Senedi (Borsa İstanbul) Kapsamı içinden yüzde 58 virgül 40 getiri ile İstanbul Portföy Üçüncü Hisse Senedi Fonu (Hisse Yoğun) (IIH) oldu. Son bir yılda lider fon, Yerli Hisse Senedi (Borsa İstanbul) Kapsamı içinden yüzde 74 virgül 50 getiri ile İstanbul Portföy Üçüncü Hisse Senedi Fonu (Hisse Yoğun) (IIH) oldu.\n\nKripto para piyasasının toplam büyüklüğü 1 virgül 80 trilyon dolar, Bitkoin dominansı ise yüzde 54 virgül 04 seviyesinde. Bitkoin, günü yüzde 2 virgül 74 artışla 48288 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 64, aylıkta yüzde 8 virgül 48 (azalış), yılbaşından itibaren yüzde 44 virgül 82 (azalış) ve son bir yılda yüzde 44 virgül 88 değişim kaydetti. Eteryum, günü yüzde 2 virgül 89 artışla 1568 virgül 18 Dolar seviyesinde tamamladı. Ripıl İks Ar Pi, günü yüzde 1 virgül 81 artışla 0 virgül 79 Dolar seviyesinde tamamladı. Dolar Türk Lirası kuru, günü yüzde 0 virgül 22 artışla 51 virgül 60 Türk Lirası seviyesinde tamamladı. Euro Türk Lirası kuru, günü yüzde 0 virgül 08 yatay seyirle 55 virgül 21 Türk Lirası seviyesinde tamamladı. Euro Dolar paritesi, günü yüzde 0 virgül 12 düşüşle 1 virgül 07 Dolar seviyesinde tamamladı. Küresel Dolar Endeksi Diksiy, günü yüzde 0 virgül 11 düşüşle 106 virgül 26 puan seviyesinde tamamladı. Amerika beş yıllık tahvil faizi, günü yüzde 0 virgül 33 artışla 4 virgül 87 % seviyesinde tamamladı. Amerika on yıllık tahvil faizi, günü yüzde 0 virgül 34 artışla 5 virgül 03 % seviyesinde tamamladı. Amerika otuz yıllık tahvil faizi, günü yüzde 0 virgül 30 artışla 5 virgül 43 % seviyesinde tamamladı. Türkiye iki yıllık gösterge tahvil faizi, günü yüzde 0 yatay seyirle 38 virgül 28 % seviyesinde tamamladı. Türkiye on yıllık tahvil faizi, günü yüzde 0 virgül 09 yatay seyirle 34 virgül 79 % seviyesinde tamamladı. Brent petrol, günü yüzde 2 virgül 50 düşüşle 88 virgül 38 Dolar seviyesinde tamamladı. Bakır, günü yüzde 1 virgül 85 artışla 5 virgül 51 Dolar seviyesinde tamamladı. Buğday, günü yüzde 0 virgül 05 yatay seyirle 553 virgül 50 cent seviyesinde tamamladı. Kahve, günü yüzde 0 virgül 54 düşüşle 293 virgül 85 cent seviyesinde tamamladı.\n\nABD ve Türkiye ekonomik takviminde öne çıkan başlıklar: Bugün Türkiye (Türkiye Cumhuriyet Merkez Bankası) tarafında Türkiye Cumhuriyet Merkez Bankası Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri takip edildi; açıklanan veri -, beklenti -. Bu haftanın kalanında ABD (Amerikan Merkez Bankası Fed/Makro) Çekirdek PCE Enflasyon Endeksi (Aylık), ABD (Amerikan Merkez Bankası Fed/Makro) Gayri Safi Yurt İçi Hasıla Büyüme Oranı (Çeyreklik) verileri izlenecek. Gelecek haftanın kritik gündeminde ise 2026-12-31 tarihinde Türkiye (Türkiye Cumhuriyet Merkez Bankası) Türkiye Cumhuriyet Merkez Bankası Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri yer alıyor.\n\nFinans otoriteleri, bankalar ve reel sektör istatistiklerinden son başlıklar: Foreks.com: Türkiye Cumhuriyet Merkez Bankası'den enflasyon ve faiz mesajı: Gerekirse para politikası sıkılaştırılacak. Cumhuriyet: Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar. Bloomberght: Türkiye Cumhuriyet Merkez Bankası, 2027 Para Politikası Metni'ni yayımladı. Ekonomim: Türkiye Cumhuriyet Merkez Bankası'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, Para Politikası Kurulu 8 kez toplanacak. İstanbul Ticaret Gazetesi: Japonya Merkez Bankası'ndan faiz artırımı sinyali! BoJ tutanaklarında yüzde 3 enflasyon uyarısı. TÜİK, Denizli’de konut satış rakamlarını açıkladı. Konut satışlarında büyük düşüş. TÜİK rakamları açıkladı. Otomobil ve Hafif Ticari Araç Satışları Kasımda Yüzde 29 virgül 3 Düştü. Otomobil satışları kasımda yüzde 29 virgül 30 geriledi: Kasım 2026 Otomotiv Distribütörleri ve Mobilite Derneği verileri. Bültenimizin sonuna geldik. İyi ve kazançlı günler dileriz.",
+  "tts_tam_metin": "İyi günler. 2026-12-25 tarihli Günlük Küresel ve Yerel Finans Bültenine hoş geldiniz. Bugün Borsa İstanbul'un Türk Lirası ve Dolar bazlı teknik görünümünü, Es end Pi 500, altın, gümüş, TEFAS şampiyon fonları, kripto piyasasını ve iki haftalık ekonomik takvimi aktarıyoruz.\n\nBorsa İstanbul ile başlıyoruz. Borsa İstanbul yüz endeksi, günü yüzde 0 virgül 28 düşüşle 11063 puan seviyesinde tamamladı. Haftalık bazda yüzde 0 virgül 48, aylıkta yüzde 2 virgül 98 (artış), yılbaşından itibaren yüzde 1 virgül 76 (azalış) ve son bir yılda yüzde 2 virgül 05 değişim kaydetti. Borsa İstanbul otuz endeksi, günü yüzde 0 virgül 49 düşüşle 14003 puan seviyesinde tamamladı. Borsa İstanbul bankacılık endeksi, günü yüzde 0 virgül 59 artışla 14899 puan seviyesinde tamamladı. Borsa İstanbul sınai endeksi, günü yüzde 0 virgül 52 düşüşle 12780 puan seviyesinde tamamladı. Dolar bazında Borsa İstanbul yüz endeksi 214 virgül 35 dolar seviyesindedir. Teknik analizde son bir yılın dolar zirvesi olan 333 virgül 44 dolardan yüzde 35 virgül 7 aşağıda, bir yıllık dolar tabanı olan 208 virgül 99 dolardan ise yüzde 2 virgül 6 yukarıda işlem görüyor. İki yüz günlük dolar ortalaması 277 virgül 10 dolar, Ar Es Ay göstergesi ise 46 virgül 3 seviyesindedir.\n\nKüresel endeksler ve kıymetli madenler cephesine geçiyoruz. Es end Pi beş yüz endeksi, günü yüzde 0 virgül 71 artışla 7430 virgül 93 puan seviyesinde tamamladı. Haftalık bazda yüzde 3 virgül 26, aylıkta yüzde 3 virgül 19 (artış), yılbaşından itibaren yüzde 8 virgül 55 (artış) ve son bir yılda yüzde 7 virgül 23 değişim kaydetti. Nazdak teknoloji endeksi, günü yüzde 0 virgül 63 artışla 25187 puan seviyesinde tamamladı. Ons altın, günü yüzde 0 virgül 78 artışla 3646 virgül 70 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 35, aylıkta yüzde 2 virgül 38 (artış), yılbaşından itibaren yüzde 16 (azalış) ve son bir yılda yüzde 19 virgül 90 değişim kaydetti. Ons gümüş, günü yüzde 2 virgül 32 artışla 42 virgül 42 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 2 virgül 07, aylıkta yüzde 4 virgül 08 (artış), yılbaşından itibaren yüzde 39 virgül 51 (azalış) ve son bir yılda yüzde 44 virgül 53 değişim kaydetti. Türk Lirası bazında günlük fiyatlarda Gram Altın 6051 virgül 09 Türk Lirası, Gram Gümüş ise 70 virgül 40 Türk Lirası seviyesindedir. Altın Gümüş oranı ise 85 virgül 96 düzeyindedir. Korku ve Açgözlülük endeksleri; Es end Pi 500 (ABD Borsası) için 54 puan ile Nötr, Altın (Ons Gold) için 33 puan ile Korku, Kripto Piyasası (Bitkoin & Genel) için 15 puan ile Aşırı Korku bölgesine işaret ediyor.\n\nTEFAS yatırım fonlarında dönemsel bazda en çok kazandıran fonlar şöyle: Son bir günde lider fon, Yerli Hisse Senedi (Borsa İstanbul) Kapsamı içinden yüzde 2 virgül 42 getiri ile İş Portföy Borsa İstanbul Teknoloji Ağırlıklı Sınırlamalı Endeks Hisse Senedi Fonu (TI2) oldu. Son bir haftada lider fon, Altın & Kıymetli Madenler Kapsamı içinden yüzde 6 virgül 80 getiri ile Ak Portföy Gümüş Fon Sepeti Fonu (GUM) oldu. Son bir ayda lider fon, Altın & Kıymetli Madenler Kapsamı içinden yüzde 11 virgül 40 getiri ile Ak Portföy Gümüş Fon Sepeti Fonu (GUM) oldu. Yılbaşından itibaren lider fon, Yerli Hisse Senedi (Borsa İstanbul) Kapsamı içinden yüzde 58 virgül 40 getiri ile İstanbul Portföy Üçüncü Hisse Senedi Fonu (Hisse Yoğun) (IIH) oldu. Son bir yılda lider fon, Yerli Hisse Senedi (Borsa İstanbul) Kapsamı içinden yüzde 74 virgül 50 getiri ile İstanbul Portföy Üçüncü Hisse Senedi Fonu (Hisse Yoğun) (IIH) oldu.\n\nKripto para piyasasının toplam büyüklüğü 1 virgül 86 trilyon dolar, Bitkoin dominansı ise yüzde 54 virgül 67 seviyesinde. Bitkoin, günü yüzde 2 virgül 58 artışla 50455 Dolar seviyesinde tamamladı. Haftalık bazda yüzde 8 virgül 72, aylıkta yüzde 11 virgül 24 (artış), yılbaşından itibaren yüzde 42 virgül 34 (azalış) ve son bir yılda yüzde 42 virgül 16 değişim kaydetti. Eteryum, günü yüzde 3 virgül 45 artışla 1613 virgül 82 Dolar seviyesinde tamamladı. Ripıl İks Ar Pi, günü yüzde 1 virgül 85 artışla 0 virgül 83 Dolar seviyesinde tamamladı. Dolar Türk Lirası kuru, günü yüzde 0 virgül 01 yatay seyirle 51 virgül 61 Türk Lirası seviyesinde tamamladı. Euro Türk Lirası kuru, günü yüzde 0 virgül 20 artışla 55 virgül 21 Türk Lirası seviyesinde tamamladı. Euro Dolar paritesi, günü yüzde 0 virgül 39 artışla 1 virgül 07 Dolar seviyesinde tamamladı. Küresel Dolar Endeksi Diksiy, günü yüzde 0 virgül 29 düşüşle 106 virgül 06 puan seviyesinde tamamladı. Amerika beş yıllık tahvil faizi, günü yüzde 0 virgül 14 düşüşle 4 virgül 86 % seviyesinde tamamladı. Amerika on yıllık tahvil faizi, günü yüzde 0 yatay seyirle 5 virgül 03 % seviyesinde tamamladı. Amerika otuz yıllık tahvil faizi, günü yüzde 0 virgül 11 artışla 5 virgül 43 % seviyesinde tamamladı. Türkiye iki yıllık gösterge tahvil faizi, günü yüzde 0 virgül 37 düşüşle 38 virgül 01 % seviyesinde tamamladı. Türkiye on yıllık tahvil faizi, günü yüzde 0 virgül 14 artışla 34 virgül 68 % seviyesinde tamamladı. Brent petrol, günü yüzde 0 virgül 17 artışla 90 virgül 80 Dolar seviyesinde tamamladı. Bakır, günü yüzde 0 virgül 81 artışla 5 virgül 46 Dolar seviyesinde tamamladı. Buğday, günü yüzde 0 virgül 54 düşüşle 550 virgül 25 cent seviyesinde tamamladı. Kahve, günü yüzde 0 virgül 78 düşüşle 293 virgül 15 cent seviyesinde tamamladı.\n\nABD ve Türkiye ekonomik takviminde öne çıkan başlıklar: Bu haftanın kalanında Türkiye (Türkiye Cumhuriyet Merkez Bankası) Türkiye Cumhuriyet Merkez Bankası Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri, ABD (Amerikan Merkez Bankası Fed/Makro) Çekirdek PCE Enflasyon Endeksi (Aylık), ABD (Amerikan Merkez Bankası Fed/Makro) Gayri Safi Yurt İçi Hasıla Büyüme Oranı (Çeyreklik) verileri izlenecek. Gelecek haftanın kritik gündeminde ise 2027-01-07 tarihinde Türkiye (Türkiye Cumhuriyet Merkez Bankası) Türkiye Cumhuriyet Merkez Bankası Haftalık Uluslararası Rezervler ve Yabancı Menkul Kıymet İstatistikleri yer alıyor.\n\nFinans otoriteleri, bankalar ve reel sektör istatistiklerinden son başlıklar: Cumhuriyet: Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar. Bloomberght: Türkiye Cumhuriyet Merkez Bankası, 2027 Para Politikası Metni'ni yayımladı. İstanbul Ticaret Gazetesi: Japonya Merkez Bankası'ndan faiz artırımı sinyali! BoJ tutanaklarında yüzde 3 enflasyon uyarısı. Ekonomim: Türkiye Cumhuriyet Merkez Bankası'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, Para Politikası Kurulu 8 kez toplanacak. gdh dijital: Merkez Bankası 2027 yol haritasını açıkladı! İşte faiz, enflasyon ve döviz politikası. TÜİK, Denizli’de konut satış rakamlarını açıkladı. TÜİK: Kasımda 130 bin 167 konut satıldı. Otomobil ve Hafif Ticari Araç Satışları Kasımda Yüzde 29 virgül 3 Düştü. Otomobil satışları kasımda yüzde 29 virgül 30 geriledi: Kasım 2026 Otomotiv Distribütörleri ve Mobilite Derneği verileri. Bültenimizin sonuna geldik. İyi ve kazançlı günler dileriz.",
   "ham_veriler": {
-    "tarih": "2026-12-24",
-    "olusturulma_zamani": "2026-12-24 13:48:36",
+    "tarih": "2026-12-25",
+    "olusturulma_zamani": "2026-12-25 13:57:31",
     "bist_endeksleri": [
       {
         "kod": "XU100.IS",
@@ -69,21 +69,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Borsa İstanbul yüz endeksi",
         "birim": "puan",
         "kategori": "bist",
-        "fiyat": 11092.48,
-        "onceki_kapanis": 10949.4,
-        "degisim_1g": 1.31,
-        "degisim_1h": 1.85,
-        "degisim_1a": 4.1,
-        "degisim_3a": -14.01,
-        "degisim_ytd": -1.5,
-        "degisim_1y": -2.18,
+        "fiyat": 11062.96,
+        "onceki_kapanis": 11094.4,
+        "degisim_1g": -0.28,
+        "degisim_1h": 0.48,
+        "degisim_1a": 2.98,
+        "degisim_3a": -12.15,
+        "degisim_ytd": -1.76,
+        "degisim_1y": -2.05,
         "not_bilgisi": "",
         "kaynak": "Yahoo + TradingView (✓ Doğrulandı)",
         "zirve_tum_zamanlar": 15204.92,
-        "zirveye_uzaklik_yuzde": -27.06,
+        "zirveye_uzaklik_yuzde": -27.24,
         "zirve_52h": 15204.92,
-        "zirve_52h_uzaklik_yuzde": -27.06,
-        "degisim_5y": 509.18
+        "zirve_52h_uzaklik_yuzde": -27.24,
+        "degisim_5y": 507.67
       },
       {
         "kod": "XU030.IS",
@@ -91,21 +91,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Borsa İstanbul otuz endeksi",
         "birim": "puan",
         "kategori": "bist",
-        "fiyat": 14067.7,
-        "onceki_kapanis": 13892.7,
-        "degisim_1g": 1.26,
-        "degisim_1h": 2.6,
-        "degisim_1a": 5.27,
-        "degisim_3a": -11.78,
-        "degisim_ytd": 15.09,
-        "degisim_1y": 14.14,
+        "fiyat": 14002.77,
+        "onceki_kapanis": 14071.1,
+        "degisim_1g": -0.49,
+        "degisim_1h": 0.6,
+        "degisim_1a": 4.08,
+        "degisim_3a": -10.52,
+        "degisim_ytd": 14.56,
+        "degisim_1y": 14.5,
         "not_bilgisi": "",
         "kaynak": "Yahoo + TradingView (✓ Doğrulandı)",
         "zirve_tum_zamanlar": 17516.1,
-        "zirveye_uzaklik_yuzde": -19.7,
+        "zirveye_uzaklik_yuzde": -20.05,
         "zirve_52h": 17516.1,
-        "zirve_52h_uzaklik_yuzde": -19.7,
-        "degisim_5y": 603.19
+        "zirve_52h_uzaklik_yuzde": -20.05,
+        "degisim_5y": 600.12
       },
       {
         "kod": "XBANK.IS",
@@ -113,21 +113,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Borsa İstanbul bankacılık endeksi",
         "birim": "puan",
         "kategori": "bist",
-        "fiyat": 14813.32,
-        "onceki_kapanis": 14385.5,
-        "degisim_1g": 2.97,
-        "degisim_1h": 6.16,
-        "degisim_1a": -0.29,
-        "degisim_3a": -8.94,
-        "degisim_ytd": -10.44,
-        "degisim_1y": -9.71,
+        "fiyat": 14899.31,
+        "onceki_kapanis": 14811.2,
+        "degisim_1g": 0.59,
+        "degisim_1h": 6.7,
+        "degisim_1a": 0.29,
+        "degisim_3a": -7.59,
+        "degisim_ytd": -9.92,
+        "degisim_1y": -8.07,
         "not_bilgisi": "",
         "kaynak": "Yahoo + TradingView (✓ Doğrulandı)",
         "zirve_tum_zamanlar": 20940.2,
-        "zirveye_uzaklik_yuzde": -29.23,
+        "zirveye_uzaklik_yuzde": -28.85,
         "zirve_52h": 20940.2,
-        "zirve_52h_uzaklik_yuzde": -29.23,
-        "degisim_5y": 780.2
+        "zirve_52h_uzaklik_yuzde": -28.85,
+        "degisim_5y": 785.19
       },
       {
         "kod": "XUSIN.IS",
@@ -135,14 +135,14 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Borsa İstanbul sınai endeksi",
         "birim": "puan",
         "kategori": "bist",
-        "fiyat": 12843.17,
-        "onceki_kapanis": 12673.8,
-        "degisim_1g": 1.34,
-        "degisim_1h": 0.07,
-        "degisim_1a": 1.57,
-        "degisim_3a": -25.84,
-        "degisim_ytd": -8.35,
-        "degisim_1y": -9.46,
+        "fiyat": 12779.91,
+        "onceki_kapanis": 12846.2,
+        "degisim_1g": -0.52,
+        "degisim_1h": -2.22,
+        "degisim_1a": -0.63,
+        "degisim_3a": -23.04,
+        "degisim_ytd": -8.8,
+        "degisim_1y": -9.95,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": null,
@@ -153,46 +153,46 @@ window.LATEST_FINANCE_REPORT = {
       }
     ],
     "bist100_dolar_teknik": {
-      "guncel_usd": 214.98,
-      "guncel_tl": 11092.48,
-      "usdtry_kuru": 51.6,
-      "degisim_1g_usd": 1.09,
-      "degisim_1h_usd": 1.17,
-      "degisim_1a_usd": 2.22,
-      "degisim_3a_usd": -18.42,
-      "degisim_ytd_usd": -18.01,
-      "degisim_1y_usd": -18.77,
+      "guncel_usd": 214.35,
+      "guncel_tl": 11062.96,
+      "usdtry_kuru": 51.61,
+      "degisim_1g_usd": -0.27,
+      "degisim_1h_usd": 0.08,
+      "degisim_1a_usd": 1.11,
+      "degisim_3a_usd": -16.6,
+      "degisim_ytd_usd": -18.25,
+      "degisim_1y_usd": -18.67,
       "tavan_52h_usd": 333.44,
       "tavan_52h_tarih": "2026-05-11",
-      "tavana_uzaklik_52h_yuzde": -35.53,
+      "tavana_uzaklik_52h_yuzde": -35.72,
       "taban_52h_usd": 208.99,
       "taban_52h_tarih": "2026-12-16",
-      "tabana_uzaklik_52h_yuzde": 2.87,
-      "kanal_konumu_52h_yuzde": 4.8,
-      "tavan_3a_usd": 257.02,
-      "tavana_uzaklik_3a_yuzde": -16.36,
+      "tabana_uzaklik_52h_yuzde": 2.56,
+      "kanal_konumu_52h_yuzde": 4.3,
+      "tavan_3a_usd": 253.23,
+      "tavana_uzaklik_3a_yuzde": -15.35,
       "taban_3a_usd": 208.99,
-      "tabana_uzaklik_3a_yuzde": 2.87,
+      "tabana_uzaklik_3a_yuzde": 2.56,
       "son_swing_tavan_usd": 219.18,
       "son_swing_tavan_tarih": "2026-12-01",
-      "swing_tavana_uzaklik_yuzde": -1.92,
+      "swing_tavana_uzaklik_yuzde": -2.2,
       "son_swing_taban_usd": 208.99,
       "son_swing_taban_tarih": "2026-12-16",
-      "swing_tabana_uzaklik_yuzde": 2.87,
+      "swing_tabana_uzaklik_yuzde": 2.56,
       "fib_236_usd": 304.07,
       "fib_382_usd": 285.9,
       "fib_500_usd": 271.22,
       "fib_618_usd": 256.53,
-      "ma50_usd": 221.61,
-      "ma200_usd": 277.47,
-      "rsi14_usd": 47.2,
-      "teknik_ozet_yorum": "BIST 100 Dolar bazında 214.98$ seviyesinde olup 1 yıllık dolar kanalının alt (ucuz/destek) bölgesinde (%4.8) yer alıyor. 52 haftalık zirvesinden (333.44$) %35.5 aşağıda, 52 haftalık dibinden (208.99$) ise %2.9 yukarıda bulunuyor. Endeks 200 günlük dolar ortalamasının (277.47$) altında baskı altında seyrederken RSI(14) göstergesi 47.2 seviyesindedir.",
+      "ma50_usd": 221.02,
+      "ma200_usd": 277.1,
+      "rsi14_usd": 46.3,
+      "teknik_ozet_yorum": "BIST 100 Dolar bazında 214.35$ seviyesinde olup 1 yıllık dolar kanalının alt (ucuz/destek) bölgesinde (%4.3) yer alıyor. 52 haftalık zirvesinden (333.44$) %35.7 aşağıda, 52 haftalık dibinden (208.99$) ise %2.6 yukarıda bulunuyor. Endeks 200 günlük dolar ortalamasının (277.1$) altında baskı altında seyrederken RSI(14) göstergesi 46.3 seviyesindedir.",
       "zirve_5y_usd": 339.33,
       "zirve_5y_tarih": "2024-07-22",
-      "zirveye_uzaklik_5y_yuzde": -36.68,
+      "zirveye_uzaklik_5y_yuzde": -36.83,
       "dip_5y_usd": 133.96,
       "dip_5y_tarih": "2022-02-24",
-      "dibe_uzaklik_5y_yuzde": 60.39
+      "dibe_uzaklik_5y_yuzde": 60.0
     },
     "abd_ve_kuresel_endeksler": [
       {
@@ -201,21 +201,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Es end Pi beş yüz endeksi",
         "birim": "puan",
         "kategori": "abd_endeks",
-        "fiyat": 7378.44,
-        "onceki_kapanis": 7318.07,
-        "degisim_1g": 0.82,
-        "degisim_1h": 5.8,
-        "degisim_1a": 1.95,
-        "degisim_3a": -4.23,
-        "degisim_ytd": 7.79,
-        "degisim_1y": 6.44,
+        "fiyat": 7430.93,
+        "onceki_kapanis": 7378.44,
+        "degisim_1g": 0.71,
+        "degisim_1h": 3.26,
+        "degisim_1a": 3.19,
+        "degisim_3a": -4.04,
+        "degisim_ytd": 8.55,
+        "degisim_1y": 7.23,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 7844.52,
-        "zirveye_uzaklik_yuzde": -5.94,
+        "zirveye_uzaklik_yuzde": -5.27,
         "zirve_52h": 7844.52,
-        "zirve_52h_uzaklik_yuzde": -5.94,
-        "degisim_5y": 56.86
+        "zirve_52h_uzaklik_yuzde": -5.27,
+        "degisim_5y": 57.97
       },
       {
         "kod": "^IXIC",
@@ -223,21 +223,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Nazdak teknoloji endeksi",
         "birim": "puan",
         "kategori": "abd_endeks",
-        "fiyat": 25028.96,
-        "onceki_kapanis": 24745.98,
-        "degisim_1g": 1.14,
-        "degisim_1h": 6.74,
-        "degisim_1a": 3.9,
-        "degisim_3a": -7.09,
-        "degisim_ytd": 7.69,
-        "degisim_1y": 6.0,
+        "fiyat": 25187.15,
+        "onceki_kapanis": 25028.96,
+        "degisim_1g": 0.63,
+        "degisim_1h": 3.14,
+        "degisim_1a": 6.12,
+        "degisim_3a": -6.95,
+        "degisim_ytd": 8.37,
+        "degisim_1y": 6.76,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 27722.7473,
-        "zirveye_uzaklik_yuzde": -9.72,
+        "zirveye_uzaklik_yuzde": -9.15,
         "zirve_52h": 27722.7473,
-        "zirve_52h_uzaklik_yuzde": -9.72,
-        "degisim_5y": 61.01
+        "zirve_52h_uzaklik_yuzde": -9.15,
+        "degisim_5y": 62.03
       },
       {
         "kod": "^DJI",
@@ -245,21 +245,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "umumi Dav Cons endeksi",
         "birim": "puan",
         "kategori": "abd_endeks",
-        "fiyat": 50106.46,
-        "onceki_kapanis": 49781.23,
-        "degisim_1g": 0.65,
-        "degisim_1h": 4.57,
-        "degisim_1a": 1.03,
-        "degisim_3a": -2.42,
-        "degisim_ytd": 4.25,
-        "degisim_1y": 2.82,
+        "fiyat": 50539.15,
+        "onceki_kapanis": 50106.46,
+        "degisim_1g": 0.86,
+        "degisim_1h": 3.2,
+        "degisim_1a": 1.04,
+        "degisim_3a": -2.49,
+        "degisim_ytd": 5.15,
+        "degisim_1y": 3.75,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 54744.33,
-        "zirveye_uzaklik_yuzde": -8.47,
+        "zirveye_uzaklik_yuzde": -7.68,
         "zirve_52h": 54744.33,
-        "zirve_52h_uzaklik_yuzde": -8.47,
-        "degisim_5y": 40.03
+        "zirve_52h_uzaklik_yuzde": -7.68,
+        "degisim_5y": 41.24
       },
       {
         "kod": "^VIX",
@@ -267,21 +267,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Viks korku endeksi",
         "birim": "puan",
         "kategori": "abd_endeks",
-        "fiyat": 15.58,
+        "fiyat": 14.82,
         "onceki_kapanis": 15.68,
-        "degisim_1g": -0.64,
-        "degisim_1h": -23.55,
-        "degisim_1a": -44.93,
-        "degisim_3a": -3.05,
-        "degisim_ytd": 4.21,
-        "degisim_1y": 15.66,
+        "degisim_1g": -5.48,
+        "degisim_1h": -27.28,
+        "degisim_1a": -47.61,
+        "degisim_3a": -7.78,
+        "degisim_ytd": -0.87,
+        "degisim_1y": 8.97,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 96.4,
-        "zirveye_uzaklik_yuzde": -83.83,
+        "zirveye_uzaklik_yuzde": -84.62,
         "zirve_52h": 40.03,
-        "zirve_52h_uzaklik_yuzde": -61.05,
-        "degisim_5y": -17.12
+        "zirve_52h_uzaklik_yuzde": -62.95,
+        "degisim_5y": -21.16
       }
     ],
     "altin_ve_gumus_usd": [
@@ -291,21 +291,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Ons altın",
         "birim": "USD",
         "kategori": "altin_gumus_usd",
-        "fiyat": 3661.9,
+        "fiyat": 3646.7,
         "onceki_kapanis": 3618.6,
-        "degisim_1g": 1.2,
-        "degisim_1h": -1.95,
-        "degisim_1a": 2.81,
-        "degisim_3a": -15.26,
-        "degisim_ytd": -15.65,
-        "degisim_1y": -18.68,
+        "degisim_1g": 0.78,
+        "degisim_1h": -2.35,
+        "degisim_1a": 2.38,
+        "degisim_3a": -15.61,
+        "degisim_ytd": -16.0,
+        "degisim_1y": -19.9,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 5598.75,
-        "zirveye_uzaklik_yuzde": -34.83,
+        "zirveye_uzaklik_yuzde": -35.05,
         "zirve_52h": 5598.75,
-        "zirve_52h_uzaklik_yuzde": -34.83,
-        "degisim_5y": 102.32
+        "zirve_52h_uzaklik_yuzde": -35.05,
+        "degisim_5y": 101.64
       },
       {
         "kod": "SI=F",
@@ -313,40 +313,40 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Ons gümüş",
         "birim": "USD",
         "kategori": "altin_gumus_usd",
-        "fiyat": 42.7,
+        "fiyat": 42.42,
         "onceki_kapanis": 41.46,
-        "degisim_1g": 2.98,
-        "degisim_1h": -1.45,
-        "degisim_1a": 4.75,
-        "degisim_3a": -33.54,
-        "degisim_ytd": -39.12,
-        "degisim_1y": -39.89,
+        "degisim_1g": 2.32,
+        "degisim_1h": -2.07,
+        "degisim_1a": 4.08,
+        "degisim_3a": -33.97,
+        "degisim_ytd": -39.51,
+        "degisim_1y": -44.53,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 121.647,
-        "zirveye_uzaklik_yuzde": -65.01,
+        "zirveye_uzaklik_yuzde": -64.97,
         "zirve_52h": 121.647,
-        "zirve_52h_uzaklik_yuzde": -65.01,
-        "degisim_5y": 86.82
+        "zirve_52h_uzaklik_yuzde": -64.97,
+        "degisim_5y": 87.05
       }
     ],
     "altin_gumus_ozet": {
-      "gram_altin_tl": 6074.78,
-      "gram_altin_degisim_1g": 1.42,
-      "gram_gumus_tl": 70.83,
-      "gram_gumus_degisim_1g": 3.2,
-      "altin_gumus_rasyosu": 85.77,
-      "rasyo_degisim_1g": -1.73,
-      "rasyo_degisim_1h": -0.51,
-      "rasyo_degisim_1a": -1.85,
-      "rasyo_degisim_ytd": 38.56,
-      "rasyo_degisim_1y": 35.31,
-      "rasyo_yorum": "Altın/Gümüş oranı 85.77 ile tarihsel ortalamaların (65-75) üzerinde; gümüş altına kıyasla görece ucuz bölgede."
+      "gram_altin_tl": 6051.09,
+      "gram_altin_degisim_1g": 0.77,
+      "gram_gumus_tl": 70.4,
+      "gram_gumus_degisim_1g": 2.32,
+      "altin_gumus_rasyosu": 85.96,
+      "rasyo_degisim_1g": -1.51,
+      "rasyo_degisim_1h": -0.29,
+      "rasyo_degisim_1a": -1.64,
+      "rasyo_degisim_ytd": 38.87,
+      "rasyo_degisim_1y": 44.42,
+      "rasyo_yorum": "Altın/Gümüş oranı 85.96 ile tarihsel ortalamaların (65-75) üzerinde; gümüş altına kıyasla görece ucuz bölgede."
     },
     "korku_acgozluluk_endeksleri": [
       {
         "piyasa": "S&P 500 (ABD Borsası)",
-        "skor": 49,
+        "skor": 54,
         "durum_tr": "Nötr",
         "onceki_gun": 49,
         "onceki_hafta": 37,
@@ -355,7 +355,7 @@ window.LATEST_FINANCE_REPORT = {
       },
       {
         "piyasa": "Altın (Ons Gold)",
-        "skor": 34,
+        "skor": 33,
         "durum_tr": "Korku",
         "onceki_gun": 30,
         "onceki_hafta": 37,
@@ -364,11 +364,11 @@ window.LATEST_FINANCE_REPORT = {
       },
       {
         "piyasa": "Kripto Piyasası (BTC & Genel)",
-        "skor": 13,
+        "skor": 15,
         "durum_tr": "Aşırı Korku",
-        "onceki_gun": 10,
-        "onceki_hafta": 8,
-        "onceki_ay": 13,
+        "onceki_gun": 13,
+        "onceki_hafta": 10,
+        "onceki_ay": 11,
         "aciklama": "Alternative.me kripto volatilite, hacim ve sosyal duyarlılık endeksi."
       }
     ],
@@ -744,21 +744,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Bitkoin",
         "birim": "USD",
         "kategori": "kripto",
-        "fiyat": 48288.23,
-        "onceki_kapanis": 46998.79,
-        "degisim_1g": 2.74,
-        "degisim_1h": 2.64,
-        "degisim_1a": -8.48,
-        "degisim_3a": -40.61,
-        "degisim_ytd": -44.82,
-        "degisim_1y": -44.88,
+        "fiyat": 50454.81,
+        "onceki_kapanis": 49187.5,
+        "degisim_1g": 2.58,
+        "degisim_1h": 8.72,
+        "degisim_1a": 11.24,
+        "degisim_3a": -37.77,
+        "degisim_ytd": -42.34,
+        "degisim_1y": -42.16,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 126272.0,
-        "zirveye_uzaklik_yuzde": -61.75,
+        "zirveye_uzaklik_yuzde": -60.02,
         "zirve_52h": 97939.0,
-        "zirve_52h_uzaklik_yuzde": -50.68,
-        "degisim_5y": -5.0
+        "zirve_52h_uzaklik_yuzde": -48.46,
+        "degisim_5y": -0.75
       },
       {
         "kod": "ETH-USD",
@@ -766,21 +766,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Eteryum",
         "birim": "USD",
         "kategori": "kripto",
-        "fiyat": 1568.18,
-        "onceki_kapanis": 1524.11,
-        "degisim_1g": 2.89,
-        "degisim_1h": 0.31,
-        "degisim_1a": -2.66,
-        "degisim_3a": -34.28,
-        "degisim_ytd": -47.15,
-        "degisim_1y": -46.76,
+        "fiyat": 1613.82,
+        "onceki_kapanis": 1560.0,
+        "degisim_1g": 3.45,
+        "degisim_1h": 4.78,
+        "degisim_1a": 14.26,
+        "degisim_3a": -32.31,
+        "degisim_ytd": -45.61,
+        "degisim_1y": -44.42,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 4955.3,
-        "zirveye_uzaklik_yuzde": -68.35,
+        "zirveye_uzaklik_yuzde": -67.44,
         "zirve_52h": 3403.2,
-        "zirve_52h_uzaklik_yuzde": -53.92,
-        "degisim_5y": -61.89
+        "zirve_52h_uzaklik_yuzde": -52.58,
+        "degisim_5y": -60.18
       },
       {
         "kod": "XRP-USD",
@@ -788,32 +788,32 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Ripıl İks Ar Pi",
         "birim": "USD",
         "kategori": "kripto",
-        "fiyat": 0.79,
-        "onceki_kapanis": 0.77,
-        "degisim_1g": 1.81,
-        "degisim_1h": -0.63,
-        "degisim_1a": -7.3,
-        "degisim_3a": -39.69,
-        "degisim_ytd": -57.14,
-        "degisim_1y": -57.63,
+        "fiyat": 0.83,
+        "onceki_kapanis": 0.81,
+        "degisim_1g": 1.85,
+        "degisim_1h": 6.38,
+        "degisim_1a": 12.67,
+        "degisim_3a": -36.07,
+        "degisim_ytd": -55.04,
+        "degisim_1y": -54.84,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 3.666,
-        "zirveye_uzaklik_yuzde": -78.49,
+        "zirveye_uzaklik_yuzde": -77.44,
         "zirve_52h": 2.4162,
-        "zirve_52h_uzaklik_yuzde": -67.37,
-        "degisim_5y": -20.77
+        "zirve_52h_uzaklik_yuzde": -65.76,
+        "degisim_5y": -9.3
       }
     ],
     "kripto_piyasa_ozeti": {
-      "total_mcap_trilyon_usd": 1.8,
-      "total_mcap_degisim_1g": -0.76,
-      "total_mcap_degisim_1h": 1.82,
-      "total_mcap_degisim_1a": -6.44,
-      "total_mcap_degisim_ytd": -45.64,
-      "total_mcap_degisim_1y": -45.54,
-      "btc_dominance_yuzde": 54.04,
-      "eth_dominance_yuzde": 10.67
+      "total_mcap_trilyon_usd": 1.86,
+      "total_mcap_degisim_1g": 0.5,
+      "total_mcap_degisim_1h": 7.34,
+      "total_mcap_degisim_1a": 12.3,
+      "total_mcap_degisim_ytd": -43.48,
+      "total_mcap_degisim_1y": -42.95,
+      "btc_dominance_yuzde": 54.67,
+      "eth_dominance_yuzde": 10.65
     },
     "tahvil_ve_cds": [
       {
@@ -822,21 +822,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Amerika beş yıllık tahvil faizi",
         "birim": "%",
         "kategori": "tahvil_cds",
-        "fiyat": 4.87,
-        "onceki_kapanis": 4.85,
-        "degisim_1g": 0.33,
-        "degisim_1h": 3.05,
-        "degisim_1a": 2.98,
-        "degisim_3a": -3.1,
-        "degisim_ytd": 30.82,
-        "degisim_1y": 30.4,
+        "fiyat": 4.86,
+        "onceki_kapanis": 4.87,
+        "degisim_1g": -0.14,
+        "degisim_1h": 1.19,
+        "degisim_1a": 3.18,
+        "degisim_3a": -2.9,
+        "degisim_ytd": 30.63,
+        "degisim_1y": 30.8,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 9.977,
-        "zirveye_uzaklik_yuzde": -51.25,
+        "zirveye_uzaklik_yuzde": -51.27,
         "zirve_52h": 5.153,
-        "zirve_52h_uzaklik_yuzde": -5.61,
-        "degisim_5y": 291.19
+        "zirve_52h_uzaklik_yuzde": -5.65,
+        "degisim_5y": 291.03
       },
       {
         "kod": "^TNX",
@@ -845,20 +845,20 @@ window.LATEST_FINANCE_REPORT = {
         "birim": "%",
         "kategori": "tahvil_cds",
         "fiyat": 5.03,
-        "onceki_kapanis": 5.01,
-        "degisim_1g": 0.34,
-        "degisim_1h": 2.72,
-        "degisim_1a": 2.24,
-        "degisim_3a": -2.6,
+        "onceki_kapanis": 5.03,
+        "degisim_1g": 0.0,
+        "degisim_1h": 1.15,
+        "degisim_1a": 2.53,
+        "degisim_3a": -3.01,
         "degisim_ytd": 20.78,
-        "degisim_1y": 20.6,
+        "degisim_1y": 21.57,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 15.82,
-        "zirveye_uzaklik_yuzde": -68.24,
+        "zirveye_uzaklik_yuzde": -68.22,
         "zirve_52h": 5.365,
-        "zirve_52h_uzaklik_yuzde": -6.36,
-        "degisim_5y": 236.28
+        "zirve_52h_uzaklik_yuzde": -6.28,
+        "degisim_5y": 236.55
       },
       {
         "kod": "^TYX",
@@ -867,20 +867,20 @@ window.LATEST_FINANCE_REPORT = {
         "birim": "%",
         "kategori": "tahvil_cds",
         "fiyat": 5.43,
-        "onceki_kapanis": 5.41,
-        "degisim_1g": 0.3,
-        "degisim_1h": 2.42,
-        "degisim_1a": 2.49,
-        "degisim_3a": -0.64,
-        "degisim_ytd": 12.11,
-        "degisim_1y": 12.32,
+        "onceki_kapanis": 5.43,
+        "degisim_1g": 0.11,
+        "degisim_1h": 1.27,
+        "degisim_1a": 2.65,
+        "degisim_3a": -1.31,
+        "degisim_ytd": 12.23,
+        "degisim_1y": 13.21,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 10.234,
-        "zirveye_uzaklik_yuzde": -46.98,
+        "zirveye_uzaklik_yuzde": -46.92,
         "zirve_52h": 5.733,
-        "zirve_52h_uzaklik_yuzde": -5.35,
-        "degisim_5y": 184.83
+        "zirve_52h_uzaklik_yuzde": -5.25,
+        "degisim_5y": 185.14
       },
       {
         "kod": "TR2Y",
@@ -888,21 +888,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Türkiye iki yıllık gösterge tahvil faizi",
         "birim": "%",
         "kategori": "tahvil_cds",
-        "fiyat": 38.28,
+        "fiyat": 38.01,
         "onceki_kapanis": null,
-        "degisim_1g": 0.0,
-        "degisim_1h": 0.16,
-        "degisim_1a": 4.88,
-        "degisim_3a": 3.85,
-        "degisim_ytd": 11.54,
-        "degisim_1y": 9.87,
+        "degisim_1g": -0.37,
+        "degisim_1h": -0.6,
+        "degisim_1a": 3.63,
+        "degisim_3a": 3.12,
+        "degisim_ytd": 10.75,
+        "degisim_1y": 9.29,
         "not_bilgisi": "",
         "kaynak": "TradingView",
         "zirve_tum_zamanlar": 46.08,
-        "zirveye_uzaklik_yuzde": -16.93,
+        "zirveye_uzaklik_yuzde": -17.51,
         "zirve_52h": 40.67,
-        "zirve_52h_uzaklik_yuzde": -5.88,
-        "degisim_5y": 78.3
+        "zirve_52h_uzaklik_yuzde": -6.54,
+        "degisim_5y": 77.04
       },
       {
         "kod": "TR10Y",
@@ -910,21 +910,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Türkiye on yıllık tahvil faizi",
         "birim": "%",
         "kategori": "tahvil_cds",
-        "fiyat": 34.79,
+        "fiyat": 34.68,
         "onceki_kapanis": null,
-        "degisim_1g": 0.09,
-        "degisim_1h": 0.26,
-        "degisim_1a": 3.57,
-        "degisim_3a": 6.55,
-        "degisim_ytd": 28.05,
-        "degisim_1y": 23.37,
+        "degisim_1g": 0.14,
+        "degisim_1h": -0.17,
+        "degisim_1a": 2.85,
+        "degisim_3a": 6.22,
+        "degisim_ytd": 27.64,
+        "degisim_1y": 22.98,
         "not_bilgisi": "",
         "kaynak": "TradingView",
         "zirve_tum_zamanlar": 34.97,
-        "zirveye_uzaklik_yuzde": -0.51,
+        "zirveye_uzaklik_yuzde": -0.83,
         "zirve_52h": 34.97,
-        "zirve_52h_uzaklik_yuzde": -0.51,
-        "degisim_5y": 55.1
+        "zirve_52h_uzaklik_yuzde": -0.83,
+        "degisim_5y": 54.61
       },
       {
         "kod": "TR_CDS_5Y",
@@ -956,21 +956,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Dolar Türk Lirası kuru",
         "birim": "TL",
         "kategori": "doviz",
-        "fiyat": 51.6,
-        "onceki_kapanis": 51.49,
-        "degisim_1g": 0.22,
-        "degisim_1h": 0.67,
+        "fiyat": 51.61,
+        "onceki_kapanis": 51.62,
+        "degisim_1g": -0.01,
+        "degisim_1h": 0.4,
         "degisim_1a": 1.84,
-        "degisim_3a": 5.36,
-        "degisim_ytd": 20.13,
-        "degisim_1y": 20.42,
+        "degisim_3a": 5.34,
+        "degisim_ytd": 20.16,
+        "degisim_1y": 20.43,
         "not_bilgisi": "",
         "kaynak": "Yahoo + ER-API (✓ Doğrulandı)",
-        "zirve_tum_zamanlar": 51.6372,
-        "zirveye_uzaklik_yuzde": -0.02,
-        "zirve_52h": 51.6372,
-        "zirve_52h_uzaklik_yuzde": -0.02,
-        "degisim_5y": 353.01
+        "zirve_tum_zamanlar": 51.6479,
+        "zirveye_uzaklik_yuzde": -0.07,
+        "zirve_52h": 51.6479,
+        "zirve_52h_uzaklik_yuzde": -0.07,
+        "degisim_5y": 352.9
       },
       {
         "kod": "EURTRY=X",
@@ -979,20 +979,20 @@ window.LATEST_FINANCE_REPORT = {
         "birim": "TL",
         "kategori": "doviz",
         "fiyat": 55.21,
-        "onceki_kapanis": 55.26,
-        "degisim_1g": -0.08,
-        "degisim_1h": 0.84,
-        "degisim_1a": -0.6,
-        "degisim_3a": -0.94,
-        "degisim_ytd": 9.11,
-        "degisim_1y": 8.91,
+        "onceki_kapanis": 55.1,
+        "degisim_1g": 0.2,
+        "degisim_1h": 0.03,
+        "degisim_1a": -0.99,
+        "degisim_3a": -0.96,
+        "degisim_ytd": 9.1,
+        "degisim_1y": 9.48,
         "not_bilgisi": "",
         "kaynak": "Yahoo + ER-API (✓ Doğrulandı)",
         "zirve_tum_zamanlar": 56.5863,
-        "zirveye_uzaklik_yuzde": -2.43,
+        "zirveye_uzaklik_yuzde": -2.44,
         "zirve_52h": 56.5863,
-        "zirve_52h_uzaklik_yuzde": -2.43,
-        "degisim_5y": 332.78
+        "zirve_52h_uzaklik_yuzde": -2.44,
+        "degisim_5y": 332.73
       },
       {
         "kod": "EURUSD=X",
@@ -1002,19 +1002,19 @@ window.LATEST_FINANCE_REPORT = {
         "kategori": "doviz",
         "fiyat": 1.07,
         "onceki_kapanis": 1.07,
-        "degisim_1g": -0.12,
-        "degisim_1h": 0.18,
-        "degisim_1a": -2.48,
-        "degisim_3a": -6.04,
-        "degisim_ytd": -9.0,
-        "degisim_1y": -9.37,
+        "degisim_1g": 0.39,
+        "degisim_1h": -0.14,
+        "degisim_1a": -2.32,
+        "degisim_3a": -5.78,
+        "degisim_ytd": -8.78,
+        "degisim_1y": -9.08,
         "not_bilgisi": "",
         "kaynak": "Yahoo + ER-API (✓ Doğrulandı)",
         "zirve_tum_zamanlar": 1.6038,
-        "zirveye_uzaklik_yuzde": -33.36,
+        "zirveye_uzaklik_yuzde": -33.23,
         "zirve_52h": 1.2083,
-        "zirve_52h_uzaklik_yuzde": -11.55,
-        "degisim_5y": -5.62
+        "zirve_52h_uzaklik_yuzde": -11.37,
+        "degisim_5y": -5.43
       },
       {
         "kod": "DX-Y.NYB",
@@ -1022,21 +1022,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Küresel Dolar Endeksi Diksiy",
         "birim": "puan",
         "kategori": "doviz",
-        "fiyat": 106.26,
+        "fiyat": 106.06,
         "onceki_kapanis": 106.37,
-        "degisim_1g": -0.11,
-        "degisim_1h": 0.2,
-        "degisim_1a": 2.36,
-        "degisim_3a": 5.24,
-        "degisim_ytd": 8.12,
-        "degisim_1y": 8.45,
+        "degisim_1g": -0.29,
+        "degisim_1h": 0.01,
+        "degisim_1a": 2.17,
+        "degisim_3a": 5.04,
+        "degisim_ytd": 7.92,
+        "degisim_1y": 8.2,
         "not_bilgisi": "",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 164.72,
-        "zirveye_uzaklik_yuzde": -35.5,
+        "zirveye_uzaklik_yuzde": -35.57,
         "zirve_52h": 106.65,
-        "zirve_52h_uzaklik_yuzde": -0.38,
-        "degisim_5y": 10.63
+        "zirve_52h_uzaklik_yuzde": -0.49,
+        "degisim_5y": 10.51
       }
     ],
     "petrol_ve_emtia": [
@@ -1046,21 +1046,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Brent petrol",
         "birim": "USD",
         "kategori": "emtia",
-        "fiyat": 88.38,
+        "fiyat": 90.8,
         "onceki_kapanis": 90.65,
-        "degisim_1g": -2.5,
-        "degisim_1h": -1.43,
-        "degisim_1a": -3.3,
-        "degisim_3a": -15.28,
-        "degisim_ytd": 45.24,
-        "degisim_1y": 42.0,
+        "degisim_1g": 0.17,
+        "degisim_1h": 1.27,
+        "degisim_1a": -0.66,
+        "degisim_3a": -12.96,
+        "degisim_ytd": 49.22,
+        "degisim_1y": 49.74,
         "not_bilgisi": "Enerji",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 148.41,
-        "zirveye_uzaklik_yuzde": -40.45,
+        "zirveye_uzaklik_yuzde": -40.56,
         "zirve_52h": 119.5,
-        "zirve_52h_uzaklik_yuzde": -26.04,
-        "degisim_5y": 15.35
+        "zirve_52h_uzaklik_yuzde": -26.18,
+        "degisim_5y": 15.14
       },
       {
         "kod": "HG=F",
@@ -1068,21 +1068,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Bakır",
         "birim": "USD",
         "kategori": "emtia",
-        "fiyat": 5.51,
+        "fiyat": 5.46,
         "onceki_kapanis": 5.41,
-        "degisim_1g": 1.85,
-        "degisim_1h": 1.84,
-        "degisim_1a": 2.77,
-        "degisim_3a": -17.69,
-        "degisim_ytd": -2.11,
-        "degisim_1y": 0.23,
+        "degisim_1g": 0.81,
+        "degisim_1h": 0.8,
+        "degisim_1a": 1.72,
+        "degisim_3a": -18.53,
+        "degisim_ytd": -3.11,
+        "degisim_1y": -5.4,
         "not_bilgisi": "Sanayi Metali",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 6.9285,
-        "zirveye_uzaklik_yuzde": -20.46,
+        "zirveye_uzaklik_yuzde": -20.42,
         "zirve_52h": 6.9285,
-        "zirve_52h_uzaklik_yuzde": -20.46,
-        "degisim_5y": 25.55
+        "zirve_52h_uzaklik_yuzde": -20.42,
+        "degisim_5y": 25.61
       },
       {
         "kod": "ZW=F",
@@ -1090,21 +1090,21 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Buğday",
         "birim": "cent",
         "kategori": "emtia",
-        "fiyat": 553.5,
+        "fiyat": 550.25,
         "onceki_kapanis": 553.25,
-        "degisim_1g": 0.05,
-        "degisim_1h": 0.18,
-        "degisim_1a": -2.85,
-        "degisim_3a": -21.29,
-        "degisim_ytd": 9.17,
-        "degisim_1y": 6.09,
+        "degisim_1g": -0.54,
+        "degisim_1h": -0.41,
+        "degisim_1a": -3.42,
+        "degisim_3a": -21.76,
+        "degisim_ytd": 8.53,
+        "degisim_1y": 6.02,
         "not_bilgisi": "Tarım Emtiası",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 1363.5,
-        "zirveye_uzaklik_yuzde": -59.41,
+        "zirveye_uzaklik_yuzde": -59.64,
         "zirve_52h": 795.0,
-        "zirve_52h_uzaklik_yuzde": -30.38,
-        "degisim_5y": -31.88
+        "zirve_52h_uzaklik_yuzde": -30.79,
+        "degisim_5y": -32.28
       },
       {
         "kod": "KC=F",
@@ -1112,27 +1112,28 @@ window.LATEST_FINANCE_REPORT = {
         "okunus": "Kahve",
         "birim": "cent",
         "kategori": "emtia",
-        "fiyat": 293.85,
+        "fiyat": 293.15,
         "onceki_kapanis": 295.45,
-        "degisim_1g": -0.54,
-        "degisim_1h": 1.64,
-        "degisim_1a": 9.42,
-        "degisim_3a": 5.47,
-        "degisim_ytd": -15.74,
-        "degisim_1y": -14.86,
+        "degisim_1g": -0.78,
+        "degisim_1h": 1.4,
+        "degisim_1a": 9.16,
+        "degisim_3a": 5.22,
+        "degisim_ytd": -15.94,
+        "degisim_1y": -16.3,
         "not_bilgisi": "Tarım Emtiası",
         "kaynak": "Yahoo Finance (Birincil)",
         "zirve_tum_zamanlar": 437.95,
-        "zirveye_uzaklik_yuzde": -32.94,
+        "zirveye_uzaklik_yuzde": -33.06,
         "zirve_52h": 383.85,
-        "zirve_52h_uzaklik_yuzde": -23.49,
-        "degisim_5y": 25.11
+        "zirve_52h_uzaklik_yuzde": -23.63,
+        "degisim_5y": 24.88
       }
     ],
-    "ekonomik_takvim_bugun": [
+    "ekonomik_takvim_bugun": [],
+    "ekonomik_takvim_bu_hafta": [
       {
-        "donem_grubu": "bugun",
-        "tarih": "2026-12-24",
+        "donem_grubu": "bu_hafta",
+        "tarih": "2026-12-31",
         "saat": "14:30",
         "ulke": "Türkiye (TCMB)",
         "onem": "Yüksek",
@@ -1140,9 +1141,7 @@ window.LATEST_FINANCE_REPORT = {
         "gerceklesen": "-",
         "beklenti": "-",
         "onceki": "-"
-      }
-    ],
-    "ekonomik_takvim_bu_hafta": [
+      },
       {
         "donem_grubu": "bu_hafta",
         "tarih": "2026-12-23",
@@ -1169,7 +1168,7 @@ window.LATEST_FINANCE_REPORT = {
     "ekonomik_takvim_gelecek_hafta": [
       {
         "donem_grubu": "gelecek_hafta",
-        "tarih": "2026-12-31",
+        "tarih": "2027-01-07",
         "saat": "14:30",
         "ulke": "Türkiye (TCMB)",
         "onem": "Yüksek",
@@ -1180,18 +1179,6 @@ window.LATEST_FINANCE_REPORT = {
       }
     ],
     "otorite_ve_banka_haberleri": [
-      {
-        "baslik": "TCMB'den enflasyon ve faiz mesajı: Gerekirse para politikası sıkılaştırılacak",
-        "kaynak": "Foreks.com",
-        "kategori": "otorite_banka",
-        "tarih_saat": "Thu, 17 Dec 2026 11:04:04 GMT",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVHRYSEdVQUx0bGFxNG11c0hLV3Qza3N6QzM0ZXVua2xiTTJaNGlscnRSajFodDhsYTNiOFRFMFVwbEhjX0FVZjhYV2lEZG9KVWczVklNNEtscUZvVnZNM0VScWRkWkwyQk8ySTg5aG5IanFHc3Jjb2hYU0ota0tXQU51Vm1vOXBWMkxoRzB6ZHBpMVJGby12aTUwazNQMEVGUlhnQUU4MkNLQWcxSVVnUlVJOVBkRDkxN0JCYTQtaUM4T0U3MjU3dVhSZ1BRU0toVzdyUHdLbUxuRGx3Sk10QWFpZjZxNU8tUmh4eFhn?oc=5",
-        "etiketler": [
-          "TCMB",
-          "Faiz",
-          "Enflasyon"
-        ]
-      },
       {
         "baslik": "Merkez Bankası 2027 planını açıkladı! İşte faiz, kur, enflasyon ve kredi kararlarında öne çıkanlar",
         "kaynak": "Cumhuriyet",
@@ -1215,18 +1202,6 @@ window.LATEST_FINANCE_REPORT = {
         ]
       },
       {
-        "baslik": "TCMB'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, PPK 8 kez toplanacak",
-        "kaynak": "Ekonomim",
-        "kategori": "otorite_banka",
-        "tarih_saat": "Fri, 18 Dec 2026 18:08:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeUQzbEtsQWFtazJXVm9jR3ZnWkxra0tZRjF1RzhrZnV1TEhDVnc4aWlXUVh2M003TVd1bWNxYnZlS1FRSTdkdExGNjBibF94VWdpSVprbDFvZkZLUmF5U2JidGxiakdqbThGS0xjUWRyc3pGaDFyTTlrVmVTdTRCUkhpR0RMNjdrSy1OY3BVd2JzQ0g0cndleU5DcjZNc21udWY3M0p1b0NBczNDUGhCS2FubUR5TS14aUt2SWpmS3RGV0hzNENqdw?oc=5",
-        "etiketler": [
-          "TCMB",
-          "Enflasyon",
-          "PPK"
-        ]
-      },
-      {
         "baslik": "Japonya Merkez Bankası'ndan faiz artırımı sinyali! BoJ tutanaklarında yüzde 3 enflasyon uyarısı",
         "kaynak": "İstanbul Ticaret Gazetesi",
         "kategori": "otorite_banka",
@@ -1239,14 +1214,27 @@ window.LATEST_FINANCE_REPORT = {
         ]
       },
       {
-        "baslik": "Merkez Bankası 2027 yol haritasını açıkladı: 8 faiz toplantısı yapılacak",
-        "kaynak": "Gazete Oksijen",
+        "baslik": "TCMB'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, PPK 8 kez toplanacak",
+        "kaynak": "Ekonomim",
         "kategori": "otorite_banka",
-        "tarih_saat": "Fri, 18 Dec 2026 17:32:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZzVQa1Iwc0s1T2lVcFZhSlZXRFFZQ3owa2RHUnpzZ2ZNMGVRcVpXU05ZNTdTcEVFQ2dmeXlpOGw0OUNOZzVNUWw0aW5LWUE4ZC10b1RIM3N5TF9ZMFgxLUh6bHZVNW4xSUt0cVZTU0J2ZVE4a21HVVNBaVE4OENfOFQtUXV4Z09jOVNoTHN3X2pEcHNZU1JpYzE0OF9IS3VHSE1BWkQtWkZ6UWNMUmRpendR?oc=5",
+        "tarih_saat": "Fri, 18 Dec 2026 18:08:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeUQzbEtsQWFtazJXVm9jR3ZnWkxra0tZRjF1RzhrZnV1TEhDVnc4aWlXUVh2M003TVd1bWNxYnZlS1FRSTdkdExGNjBibF94VWdpSVprbDFvZkZLUmF5U2JidGxiakdqbThGS0xjUWRyc3pGaDFyTTlrVmVTdTRCUkhpR0RMNjdrSy1OY3BVd2JzQ0g0cndleU5DcjZNc21udWY3M0p1b0NBczNDUGhCS2FubUR5TS14aUt2SWpmS3RGV0hzNENqdw?oc=5",
+        "etiketler": [
+          "TCMB",
+          "Enflasyon",
+          "PPK"
+        ]
+      },
+      {
+        "baslik": "Merkez Bankası 2027 yol haritasını açıkladı! İşte faiz, enflasyon ve döviz politikası",
+        "kaynak": "gdh dijital",
+        "kategori": "otorite_banka",
+        "tarih_saat": "Fri, 18 Dec 2026 18:16:48 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHhsYmhjU3I0RzFMeExSWkpKemtSUDNIZHRXUWNrVlZpdDc4TXZ4OWk0Y29xbFJtdmdtc25CQTVxYVZ4UE5Xb2ltUzN5WWwwTVhsZVhLajg0dGJBZkxlQ0E4cVZNem1vbmotTUxhTzZvLWlqdGNVN3ozV2wtdlZKNDRWZTgxd2JkRU95bFprUEF1NzBDZ0dRaFkwcVc2TmxsU3kzZThTNG9yTGZyWlJwemszS3diVDBQZ2ZSbE1tSXE?oc=5",
         "etiketler": [
           "Merkez Bankası",
-          "Faiz"
+          "Faiz",
+          "Enflasyon"
         ]
       },
       {
@@ -1283,12 +1271,22 @@ window.LATEST_FINANCE_REPORT = {
       },
       {
         "baslik": "Moody's Türkiye'nin 2027 kredi notu takvimini açıkladı",
-        "kaynak": "CNBC-e",
+        "kaynak": "Ekonomim",
         "kategori": "otorite_banka",
-        "tarih_saat": "Wed, 23 Dec 2026 19:57:36 GMT",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWsyV1VfMDBJMS0tUUlBYXFjV3MzUHpBWlU1Mm5GaXplc2xMRnlxZzlEcWt0WFdpWkNDeG92Q3BtbUlYbU5fY1BvaDJwd1Jfa01mS0tTejgwZHpsNlFQbDlya1ZZU1VtczBsU0VRendRSXZWU08yNVlHVWc3aE52WEhVdVhWRjJoUjZ3aEU0OWtOWGFl?oc=5",
+        "tarih_saat": "Wed, 23 Dec 2026 22:26:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODlBbHphZ25oZFNtVUFCQWg4Nmp6Mjg0TW5zZ05lcFZtakFtYzNOZDBfV2Jyb1BSQ3lXY0pydk1Qd2g0WmZyLUxfN3hHcmwyb2pwUi0yczVwVVh4NFZmejhLVXdCalVqUUhuNE5VWmxjTmlMWmFlXzNrSUtNODlkRDdOM2RUSTJ4ZWU4T005djFsR1prX1lTaTQ5OHB2MDJi?oc=5",
         "etiketler": [
           "Moody's"
+        ]
+      },
+      {
+        "baslik": "Fitch, Türkiye’deki yerel yönetimler için kredi notu takvimini açıkladı",
+        "kaynak": "Doviz.com",
+        "kategori": "otorite_banka",
+        "tarih_saat": "Tue, 22 Dec 2026 11:57:41 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0tsWWlUM0RHeWduQUQ4SlNrdGZxbzRoMDZaQkhCV0pWTjVsLXotdkZEakR5Y2ZtOFJ0aTVPNFVFSFhxOTZqOGFmalpmVjlVRU1Yd1gtSGU3U0swcms1NHRaMVVnLTVrMV9uUXplS2N0Q01ILVlWVm1QMHlsRVU2SUhfOE9ZM2Q5LTRHSFR5dnNuM1RNU2VDZXlvR3FXWmktT3VPTGlGdk9mS3BISzZMUG5pb29CazBKYmfSAcIBQVVfeXFMUDBERF9YWFdfc3VVbW03d2FNUUpicG9HTzhHSXBxRGltaHVraUhNSVQxY1lJeHZNMzd5cU1nZURJT3BaQTVKUklXdzRQUGhRZTl2LXlmTFBZYk5meEtlUG5uMjRmQTNnSFBabG1wbVVuVHh0YzZOd1l0Zk5oMGpTWUJNM3RDenh5VG45SjMwTTFLZVNGTjJwd3cyWGJSQU9sOGpjc1BCdDlTZkdfMWkxbndVZnNOb1Z2UXNoeHd3c3REVEE?oc=5",
+        "etiketler": [
+          "Fitch"
         ]
       }
     ],
@@ -1305,11 +1303,11 @@ window.LATEST_FINANCE_REPORT = {
         ]
       },
       {
-        "baslik": "Konut satışlarında büyük düşüş. TÜİK rakamları açıkladı",
-        "kaynak": "Nefes Gazetesi",
+        "baslik": "TÜİK: Kasımda 130 bin 167 konut satıldı",
+        "kaynak": "DHA | Demirören Haber Ajansı",
         "kategori": "konut",
-        "tarih_saat": "Thu, 17 Dec 2026 08:00:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUVqOWJtMU9hWkt0X3FoMHliSHRrQ0lONUtSSk5WOEhoMVhOcG40V1RuUW5fbXF3dWYxTWNhWkt2dlJ4ZTRmVTlWeFFNT0RodEJXMjNBSnJPbHNxdXhDSTBUWkpRNXVhRGdyQk5pLUU1YUprazVFdW9PbVp6aTBoVHdPaG9Va2wwZG9nQ25LbGlVNkhLckdTYkJ5X2MxT0JUcmNvZFVSOA?oc=5",
+        "tarih_saat": "Thu, 17 Dec 2026 08:42:20 GMT",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVpzZzY2SG5YaHpweWxncVotRWNpcG9HZl9FYkZKTVRiQkVpNm9mVDNQQmxMRVd6NzdLMUI0RDZTWC1LcVpkcWJUbXpILVBnOG9DOThyZHBlV3JkeXVpYXRRRFdfWnpod0pjZU9rekRfQnFLdVQ4eDIzaWRMRFlCR3lranB0dV92Mjh6UTBiTmR6b0lPeUE?oc=5",
         "etiketler": [
           "Konut İstatistikleri",
           "TÜİK"
@@ -1340,10 +1338,6 @@ window.LATEST_FINANCE_REPORT = {
     ],
     "grafik_verileri": {
       "bist100_tl": [
-        {
-          "d": "2026-10-01",
-          "v": 12249.0
-        },
         {
           "d": "2026-10-02",
           "v": 12270.2
@@ -1578,14 +1572,14 @@ window.LATEST_FINANCE_REPORT = {
         },
         {
           "d": "2026-12-24",
-          "v": 11092.48
+          "v": 11094.4
+        },
+        {
+          "d": "2026-12-25",
+          "v": 11062.96
         }
       ],
       "bist100_usd": [
-        {
-          "d": "2026-10-01",
-          "v": 249.38
-        },
         {
           "d": "2026-10-02",
           "v": 249.81
@@ -1820,14 +1814,14 @@ window.LATEST_FINANCE_REPORT = {
         },
         {
           "d": "2026-12-24",
-          "v": 214.98
+          "v": 214.94
+        },
+        {
+          "d": "2026-12-25",
+          "v": 214.35
         }
       ],
       "sp500": [
-        {
-          "d": "2026-09-30",
-          "v": 7651.54
-        },
         {
           "d": "2026-10-01",
           "v": 7666.45
@@ -2063,6 +2057,10 @@ window.LATEST_FINANCE_REPORT = {
         {
           "d": "2026-12-23",
           "v": 7378.44
+        },
+        {
+          "d": "2026-12-24",
+          "v": 7430.93
         }
       ],
       "ons_altin": [
@@ -2304,14 +2302,10 @@ window.LATEST_FINANCE_REPORT = {
         },
         {
           "d": "2026-12-24",
-          "v": 3661.9
+          "v": 3646.7
         }
       ],
       "btc_usd": [
-        {
-          "d": "2026-10-26",
-          "v": 80006.66
-        },
         {
           "d": "2026-10-27",
           "v": 80805.08
@@ -2546,249 +2540,253 @@ window.LATEST_FINANCE_REPORT = {
         },
         {
           "d": "2026-12-24",
-          "v": 48288.23
+          "v": 49187.5
+        },
+        {
+          "d": "2026-12-25",
+          "v": 50454.81
         }
       ],
       "btc_dominance": [
         {
-          "d": "2026-10-26",
-          "v": 55.01
-        },
-        {
           "d": "2026-10-27",
-          "v": 54.99
+          "v": 55.5
         },
         {
           "d": "2026-10-28",
-          "v": 55.01
+          "v": 55.51
         },
         {
           "d": "2026-10-29",
-          "v": 55.04
+          "v": 55.54
         },
         {
           "d": "2026-10-30",
-          "v": 55.0
+          "v": 55.5
         },
         {
           "d": "2026-10-31",
-          "v": 54.98
-        },
-        {
-          "d": "2026-11-01",
-          "v": 55.0
-        },
-        {
-          "d": "2026-11-02",
-          "v": 54.91
-        },
-        {
-          "d": "2026-11-03",
-          "v": 54.89
-        },
-        {
-          "d": "2026-11-04",
-          "v": 54.67
-        },
-        {
-          "d": "2026-11-05",
-          "v": 54.88
-        },
-        {
-          "d": "2026-11-06",
-          "v": 54.86
-        },
-        {
-          "d": "2026-11-07",
-          "v": 54.85
-        },
-        {
-          "d": "2026-11-08",
-          "v": 55.19
-        },
-        {
-          "d": "2026-11-09",
-          "v": 55.22
-        },
-        {
-          "d": "2026-11-10",
-          "v": 55.4
-        },
-        {
-          "d": "2026-11-11",
-          "v": 55.4
-        },
-        {
-          "d": "2026-11-12",
-          "v": 55.25
-        },
-        {
-          "d": "2026-11-13",
-          "v": 55.25
-        },
-        {
-          "d": "2026-11-14",
-          "v": 55.48
-        },
-        {
-          "d": "2026-11-15",
-          "v": 55.3
-        },
-        {
-          "d": "2026-11-16",
-          "v": 55.32
-        },
-        {
-          "d": "2026-11-17",
-          "v": 55.31
-        },
-        {
-          "d": "2026-11-18",
-          "v": 55.28
-        },
-        {
-          "d": "2026-11-19",
-          "v": 55.22
-        },
-        {
-          "d": "2026-11-20",
           "v": 55.49
         },
         {
-          "d": "2026-11-21",
-          "v": 55.34
+          "d": "2026-11-01",
+          "v": 55.5
         },
         {
-          "d": "2026-11-22",
-          "v": 55.29
+          "d": "2026-11-02",
+          "v": 55.41
         },
         {
-          "d": "2026-11-23",
-          "v": 55.36
+          "d": "2026-11-03",
+          "v": 55.4
         },
         {
-          "d": "2026-11-24",
-          "v": 55.31
+          "d": "2026-11-04",
+          "v": 55.18
         },
         {
-          "d": "2026-11-25",
-          "v": 55.33
-        },
-        {
-          "d": "2026-11-26",
-          "v": 55.37
-        },
-        {
-          "d": "2026-11-27",
-          "v": 55.42
-        },
-        {
-          "d": "2026-11-28",
-          "v": 55.42
-        },
-        {
-          "d": "2026-11-29",
-          "v": 55.47
-        },
-        {
-          "d": "2026-11-30",
-          "v": 55.36
-        },
-        {
-          "d": "2026-12-01",
+          "d": "2026-11-05",
           "v": 55.38
         },
         {
-          "d": "2026-12-02",
+          "d": "2026-11-06",
+          "v": 55.36
+        },
+        {
+          "d": "2026-11-07",
           "v": 55.35
         },
         {
+          "d": "2026-11-08",
+          "v": 55.69
+        },
+        {
+          "d": "2026-11-09",
+          "v": 55.73
+        },
+        {
+          "d": "2026-11-10",
+          "v": 55.9
+        },
+        {
+          "d": "2026-11-11",
+          "v": 55.91
+        },
+        {
+          "d": "2026-11-12",
+          "v": 55.75
+        },
+        {
+          "d": "2026-11-13",
+          "v": 55.76
+        },
+        {
+          "d": "2026-11-14",
+          "v": 55.98
+        },
+        {
+          "d": "2026-11-15",
+          "v": 55.8
+        },
+        {
+          "d": "2026-11-16",
+          "v": 55.82
+        },
+        {
+          "d": "2026-11-17",
+          "v": 55.81
+        },
+        {
+          "d": "2026-11-18",
+          "v": 55.78
+        },
+        {
+          "d": "2026-11-19",
+          "v": 55.72
+        },
+        {
+          "d": "2026-11-20",
+          "v": 55.99
+        },
+        {
+          "d": "2026-11-21",
+          "v": 55.84
+        },
+        {
+          "d": "2026-11-22",
+          "v": 55.79
+        },
+        {
+          "d": "2026-11-23",
+          "v": 55.86
+        },
+        {
+          "d": "2026-11-24",
+          "v": 55.81
+        },
+        {
+          "d": "2026-11-25",
+          "v": 55.84
+        },
+        {
+          "d": "2026-11-26",
+          "v": 55.87
+        },
+        {
+          "d": "2026-11-27",
+          "v": 55.92
+        },
+        {
+          "d": "2026-11-28",
+          "v": 55.92
+        },
+        {
+          "d": "2026-11-29",
+          "v": 55.97
+        },
+        {
+          "d": "2026-11-30",
+          "v": 55.86
+        },
+        {
+          "d": "2026-12-01",
+          "v": 55.88
+        },
+        {
+          "d": "2026-12-02",
+          "v": 55.86
+        },
+        {
           "d": "2026-12-03",
-          "v": 54.56
+          "v": 55.06
         },
         {
           "d": "2026-12-04",
-          "v": 54.39
+          "v": 54.89
         },
         {
           "d": "2026-12-05",
-          "v": 54.46
+          "v": 54.97
         },
         {
           "d": "2026-12-06",
-          "v": 54.47
+          "v": 54.97
         },
         {
           "d": "2026-12-07",
-          "v": 54.59
+          "v": 55.09
         },
         {
           "d": "2026-12-08",
-          "v": 54.65
+          "v": 55.15
         },
         {
           "d": "2026-12-09",
-          "v": 54.73
+          "v": 55.23
         },
         {
           "d": "2026-12-10",
-          "v": 54.46
+          "v": 54.96
         },
         {
           "d": "2026-12-11",
-          "v": 54.46
+          "v": 54.97
         },
         {
           "d": "2026-12-12",
-          "v": 54.53
+          "v": 55.03
         },
         {
           "d": "2026-12-13",
-          "v": 54.46
+          "v": 54.96
         },
         {
           "d": "2026-12-14",
-          "v": 54.63
+          "v": 55.13
         },
         {
           "d": "2026-12-15",
-          "v": 54.37
+          "v": 54.88
         },
         {
           "d": "2026-12-16",
-          "v": 54.46
+          "v": 54.96
         },
         {
           "d": "2026-12-17",
-          "v": 54.15
+          "v": 54.65
         },
         {
           "d": "2026-12-18",
-          "v": 53.88
+          "v": 54.38
         },
         {
           "d": "2026-12-19",
-          "v": 53.86
+          "v": 54.36
         },
         {
           "d": "2026-12-20",
-          "v": 53.87
+          "v": 54.37
         },
         {
           "d": "2026-12-21",
-          "v": 53.9
+          "v": 54.41
         },
         {
           "d": "2026-12-22",
-          "v": 54.11
+          "v": 54.62
         },
         {
           "d": "2026-12-23",
-          "v": 54.05
+          "v": 54.56
         },
         {
           "d": "2026-12-24",
-          "v": 54.04
+          "v": 54.74
+        },
+        {
+          "d": "2026-12-25",
+          "v": 54.67
         }
       ],
       "emtia_normalize_60g": {
@@ -3090,8 +3088,8 @@ window.LATEST_FINANCE_REPORT = {
           },
           {
             "d": "2026-12-24",
-            "v": -13.62,
-            "raw": 88.38
+            "v": -11.25,
+            "raw": 90.8
           }
         ],
         "Bakır": [
@@ -3392,8 +3390,8 @@ window.LATEST_FINANCE_REPORT = {
           },
           {
             "d": "2026-12-24",
-            "v": -14.98,
-            "raw": 5.51
+            "v": -15.84,
+            "raw": 5.45
           }
         ],
         "Buğday": [
@@ -3694,8 +3692,8 @@ window.LATEST_FINANCE_REPORT = {
           },
           {
             "d": "2026-12-24",
-            "v": -18.93,
-            "raw": 553.5
+            "v": -19.41,
+            "raw": 550.25
           }
         ],
         "Kahve": [
@@ -3996,8 +3994,8 @@ window.LATEST_FINANCE_REPORT = {
           },
           {
             "d": "2026-12-24",
-            "v": 1.94,
-            "raw": 293.85
+            "v": 1.7,
+            "raw": 293.15
           }
         ]
       }
